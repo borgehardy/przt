@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Медициналық паразитология: Қарапайымдылар</title>
+<meta name="claude:search" content="Интерактивті презентация: медициналық паразитология, қарапайымдылар (Protozoa), кіріспе және 1.1–1.3 тақырыптар. Слайдтар бойынша жылжып, кез келген терминге немесе паразит атауына курсорды апарғанда қысқа анықтама, басқанда толық ақпарат картасы ашылады. Амебалар, балантидий, лейшмания, трипаносома, лямблия, трихомонада, безгек плазмодийі, токсоплазма суреттері мен безгектің интерактивті тіршілік циклы бар.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141020);--ink:light-dark(#1b1530,#ece8f5);--mut:light-dark(#5d5670,#b3abc6);--vi:light-dark(#4b2e83,#b49cf0);--pk:light-dark(#c2255c,#ff7aa2);--lil:light-dark(#f1ecfa,#221a35);--line:light-dark(#ddd5ec,#3a2f52);--card:light-dark(#ffffff,#1b1529)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0}
+p{margin:0 0 .7em}
+a[data-k]{color:var(--vi);font-weight:600;text-decoration:underline dotted 2px;text-underline-offset:3px;cursor:pointer;border-radius:4px}
+a[data-k]:hover,a[data-k]:focus-visible{background:var(--lil);text-decoration-style:solid;outline:none}
+a[data-k]:focus-visible{box-shadow:0 0 0 2px var(--pk)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+#deck{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;scroll-snap-align:start;overflow-y:auto;padding:clamp(20px,4vw,56px) clamp(16px,5vw,72px) 96px;display:flex;flex-direction:column}
+.s>.in{max-width:1240px;width:100%;margin:auto}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--pk);margin-bottom:10px}
+.s h2{font-size:clamp(28px,4vw,48px);color:var(--vi);margin-bottom:22px}
+.g2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.g2{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.c{background:var(--lil);border-radius:14px;padding:16px 18px}
+.c h3{font-size:19px;margin-bottom:6px;color:var(--ink)}
+.c p{font-size:15.5px;color:var(--mut);margin:0}
+.c a[data-k]{font-size:inherit}
+.hint{font-size:14px;color:var(--mut);margin-top:18px}
+.fig{background:var(--lil);border-radius:20px;padding:14px;display:flex;justify-content:center}
+.fig svg{width:100%;height:auto;max-height:62vh}
+svg [data-k]{cursor:pointer}
+svg [data-k]:hover>*,svg [data-k]:focus>*{filter:brightness(1.08) drop-shadow(0 0 3px var(--pk))}
+svg text{font:600 14px Inter,sans-serif;fill:var(--ink)}
+svg .lb{fill:var(--vi);font-size:13px}
+ul.l{margin:0;padding-left:1.1em}ul.l li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{color:var(--vi);font-weight:700;background:var(--lil)}
+.scroll{overflow-x:auto}
+</style>
+
+<main id="deck">
+
+<!-- 1 Cover -->
+<section class="s" id="s1" style="background:var(--vi);color:light-dark(#fff,#140f20)">
+<div class="in g2">
+<div>
+<p style="font-size:15px;font-weight:600;opacity:.85">Медициналық протозоология · Кіріспе, тақырыптар 1.1–1.3</p>
+<h1 style="font-size:clamp(38px,6vw,72px);margin:10px 0 18px">Медициналық паразитология: Қарапайымдылар</h1>
+<p style="font-size:19px;max-width:560px;opacity:.92">Саркодалар, инфузориялар, талшықтылар және споралылар — адамда паразиттік тіршілік ететін өкілдері.</p>
+<p style="margin-top:28px;font-size:15px;opacity:.85">Кез келген асты сызылған атауға курсорды апарыңыз — қысқа анықтама шығады. Басыңыз — толық ақпарат ашылады. Слайдтар: ← → пернелері.</p>
+<p style="font-size:15px;opacity:.85">Дереккөз: Мироедова Э.П., Мамбетпаева Б.С. «Паразитарлық және трансмиссивтік аурулардың биологиялық негіздері», Астана, 2017.</p>
+</div>
+<div class="fig" style="background:light-dark(#ffffff22,#00000022)">
+<svg viewBox="0 0 400 320" aria-label="Микроскоп астындағы қарапайымдылар">
+<circle cx="200" cy="160" r="150" fill="light-dark(#fbf7ff,#2a2140)"/>
+<g data-k="e_hist" tabindex="0"><path d="M120 120c20-40 70-35 85-10 20-5 40 15 30 40 25 15 10 55-20 50-15 25-60 20-70-5-35 5-50-35-25-75z" fill="#cdb8f0" stroke="#4b2e83" stroke-width="2"/><circle cx="165" cy="150" r="14" fill="#e9a3c2" stroke="#c2255c" stroke-width="2"/><circle cx="165" cy="150" r="3" fill="#c2255c"/><circle cx="195" cy="175" r="7" fill="#e03a3a"/><circle cx="140" cy="175" r="6" fill="#e03a3a"/></g>
+<g data-k="t_gamb" tabindex="0"><path d="M240 95c20 10 40-10 60 0s30 25 45 20" fill="none" stroke="#4b2e83" stroke-width="9" stroke-linecap="round"/><path d="M345 115l20 8" stroke="#4b2e83" stroke-width="2"/><circle cx="285" cy="98" r="4" fill="#c2255c"/></g>
+<g data-k="p_falc" tabindex="0"><circle cx="275" cy="215" r="30" fill="#f2b8b8" stroke="#d26a6a"/><circle cx="268" cy="208" r="8" fill="none" stroke="#4b2e83" stroke-width="3"/><circle cx="273" cy="202" r="2.5" fill="#c2255c"/><circle cx="285" cy="226" r="7" fill="none" stroke="#4b2e83" stroke-width="3"/><circle cx="290" cy="221" r="2.5" fill="#c2255c"/></g>
+<g data-k="lamblia" tabindex="0"><path d="M150 230c0-22 16-32 30-32s30 10 30 32-15 40-30 50c-15-10-30-28-30-50z" fill="#d7e8f7" stroke="#4b2e83" stroke-width="2"/><circle cx="170" cy="225" r="6" fill="#c2255c"/><circle cx="190" cy="225" r="6" fill="#c2255c"/><path d="M180 240v40M175 280l-8 18M185 280l8 18" stroke="#4b2e83" stroke-width="1.5" fill="none"/></g>
+</svg>
+</div>
+</div>
+</section>
+
+<!-- 2 Intro -->
+<section class="s" id="s2">
+<div class="in">
+<span class="tag">Кіріспе</span>
+<h2>Паразитизмнің биологиялық негізі</h2>
+<div class="g2" style="align-items:start">
+<div>
+<p style="font-size:19px"><a data-k="parazitizm">Паразитизм</a> — бір түр (паразит) екінші түрді (иесін) мекен және қорек көзі ретінде пайдаланатын қарым-қатынас.</p>
+<p>Паразиттер адамның барлық мүшелері мен ұлпаларында тіршілік ете алады: улайды, механикалық жарақаттайды, мүшелер қызметін бұзады, кейде өлімге әкеледі.</p>
+<p>Паразиттің иесіне кіруін <a data-k="invazia">инвазия</a> деп атайды. Аурулардың атауы қоздырғыш атына <a data-k="atau">-аз, -ез, -оз</a> жұрнақтарын қосу арқылы жасалады.</p>
+</div>
+<div>
+<h3 style="font-size:19px;margin-bottom:10px">Паразиттердің топтары</h3>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))">
+<div class="c"><h3><a data-k="nagyz">Нағыз</a></h3><p>тек паразиттік тіршілік етеді</p></div>
+<div class="c"><h3><a data-k="zhalgan">Жалған</a></h3><p>кездейсоқ паразитке айналады</p></div>
+<div class="c"><h3><a data-k="turakty">Тұрақты</a></h3><p>иесінен өмір бойы кетпейді</p></div>
+<div class="c"><h3><a data-k="uakytsha">Уақытша</a></h3><p>иесін тек қорек үшін пайдаланады</p></div>
+<div class="c"><h3><a data-k="syrtky">Сыртқы</a></h3><p>иесінің дене бетінде</p></div>
+<div class="c"><h3><a data-k="endo">Эндопаразиттер</a></h3><p>иесінің мүшелерінің ішінде</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3 Hosts & diseases -->
+<section class="s" id="s3">
+<div class="in">
+<span class="tag">Кіріспе</span>
+<h2>Иелер мен аурулардың жіктелуі</h2>
+<div class="g2" style="align-items:start">
+<div>
+<h3 style="font-size:21px;margin-bottom:12px">Паразиттің иелері</h3>
+<div class="cards" style="grid-template-columns:minmax(0,1fr)">
+<div class="c"><h3><a data-k="akyrgy">Ақырғы (негізгі) ие</a></h3><p>паразит жыныстық жолмен көбейіп, жетіледі</p></div>
+<div class="c"><h3><a data-k="aralyk">Аралық ие</a></h3><p>дернәсілдік саты немесе жыныссыз көбею</p></div>
+<div class="c"><h3><a data-k="rezervuar">Резервуарлық ие</a></h3><p>паразит өзгеріссіз сақталады, инвазия көзі</p></div>
+</div>
+</div>
+<div>
+<h3 style="font-size:21px;margin-bottom:12px">Қоздырғыш көзіне қарай аурулар</h3>
+<div class="cards" style="grid-template-columns:minmax(0,1fr)">
+<div class="c"><h3><a data-k="antroponoz">Антропоноздық</a></h3><p>қоздырғыштар тек адамда болады</p></div>
+<div class="c"><h3><a data-k="zoonoz">Зооноздық</a></h3><p>қоздырғыштар тек жануарларда болады</p></div>
+<div class="c"><h3><a data-k="antropozoonoz">Антропозооноздық</a></h3><p>адамда да, жануарларда да кездеседі</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4 Transmission -->
+<section class="s" id="s4">
+<div class="in">
+<span class="tag">Кіріспе</span>
+<h2>Жұғу жолдары, жұқтырушылар және ошақтар</h2>
+<div class="cards">
+<div class="c"><h3><a data-k="aliment">Алиментарлық</a></h3><p>тамақпен, сумен, кір қолмен</p></div>
+<div class="c"><h3><a data-k="kontakt">Контактілі</a></h3><p>жарақаттанған тері, жыныстық жанасу</p></div>
+<div class="c"><h3><a data-k="transmiss">Трансмиссивті</a></h3><p>буынаяқты жұқтырушылар арқылы</p></div>
+</div>
+<div class="g2" style="margin-top:22px;align-items:start">
+<div>
+<h3 style="font-size:20px;margin-bottom:10px">Жұқтырушылар</h3>
+<p>Иесіне паразитті шағу арқылы — <a data-k="inokul">инокуляция</a>, немесе денесімен жанасу арқылы — <a data-k="kontamin">контаминация</a> енгізеді.</p>
+<p><a data-k="specif">Спецификалық</a> — қоздырғыш денесінде дамиды немесе көбейеді.<br><a data-k="mehan">Механикалық</a> — қоздырғыш өзгеріссіз тасымалданады.</p>
+</div>
+<div>
+<h3 style="font-size:20px;margin-bottom:10px"><a data-k="oshak">Аурудың ошағы</a></h3>
+<ul class="l">
+<li><a data-k="antropik">Антропикалық</a> — циклда адам және үй жануарлары</li>
+<li><a data-k="tabigi">Табиғи</a> — тек жабайы жануарлар</li>
+<li><a data-k="aralas">Аралас</a> — үй және жабайы жануарлар, тұрғындар</li>
+</ul>
+<p style="margin-top:10px"><a data-k="aldyn">Аурулардың алдын алуы</a> — шаралар жүйесі.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 5 Branches -->
+<section class="s" id="s5">
+<div class="in">
+<span class="tag">Кіріспе</span>
+<h2>Медициналық паразитологияның бөлімдері</h2>
+<p style="font-size:19px;max-width:820px"><a data-k="med_parazit">Медициналық паразитология</a> адам паразиттерінің морфологиясын, биологиясын, патогендік маңызын және паразиттік аурулардың диагностикасын, емін, алдын алуын зерттейді.</p>
+<div class="cards" style="margin-top:16px">
+<div class="c" style="background:var(--vi);color:light-dark(#fff,#140f20)"><h3 style="color:inherit"><a data-k="protozool" style="color:inherit">Медициналық протозоология</a></h3><p style="color:inherit;opacity:.9">Қарапайымдылар → протозооноздар. Біздің тақырып.</p></div>
+<div class="c"><h3><a data-k="gelmint">Медициналық гельминтология</a></h3><p>Жалпақ және жұмыр құрттар → гельминтоздар</p></div>
+<div class="c"><h3><a data-k="arahno">Медициналық арахноэнтомология</a></h3><p>Буынаяқтылар — трансмиссивті аурулардың паразиттері мен тасымалдаушылары</p></div>
+</div>
+</div>
+</section>
+
+<!-- 6 Protozoa general -->
+<section class="s" id="s6">
+<div class="in">
+<span class="tag">Тақырып 1.1</span>
+<h2>Қарапайымдылар (Protozoa) типі</h2>
+<div class="g2" style="align-items:start">
+<div>
+<p><a data-k="protozoa">Қарапайымдылар</a> — бір жасушалы ағзалар. Цитоплазмасы <a data-k="ekto">эктоплазма</a> мен <a data-k="endopl">эндоплазмаға</a> бөлінеді, бір немесе бірнеше ядросы болады. Мөлшері 30–50 мкм-ге дейін.</p>
+<p>Өмірлік циклінде екі форма бар: <a data-k="vegetativ">вегетативті</a> — белсенді қоректенеді, көбейеді; <a data-k="cista">циста</a> — қозғалмайды, қатты қабықпен қапталған. <a data-k="incist">Инцистирлену</a> паразиттің сыртқы ортада сақталып, таралуына мүмкіндік береді.</p>
+<p>Адамда: ауыз қуысында — 2 түр, қан мен тінде — 10, жыныс мүшелерінде — 1, ішекте — 12 түр.</p>
+</div>
+<div>
+<h3 style="font-size:19px;margin-bottom:10px">Адамда паразиттік тіршілік ететін 4 класс</h3>
+<div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<div class="c"><h3><a data-k="sarcodina">Саркодалар</a></h3><p>жалған аяқтар</p></div>
+<div class="c"><h3><a data-k="infusoria">Инфузориялар</a></h3><p>кірпікшелер</p></div>
+<div class="c"><h3><a data-k="flagellata">Талшықтылар</a></h3><p>талшықтар</p></div>
+<div class="c"><h3><a data-k="sporozoa">Споралылар</a></h3><p>қозғалу органоидтары жоқ</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 7 Sarcodina + amoeba drawing -->
+<section class="s" id="s7">
+<div class="in">
+<span class="tag">Тақырып 1.1 · Саркодалар класы</span>
+<h2>Адамдағы амебалар</h2>
+<div class="g2">
+<div>
+<p>Дене пішіні тұрақсыз, <a data-k="psevdopod">жалған аяқтары</a> қозғалу мен қорек ұстауға қызмет етеді. Циклі вегетативті және циста түрінде өтеді.</p>
+<div class="cards" style="grid-template-columns:minmax(0,1fr);gap:10px">
+<div class="c"><h3><a data-k="e_hist">Дизентериялық амеба</a> <i style="font-weight:400;font-size:15px">Entamoeba histolytica</i></h3><p>патогенді — амебиаздың қоздырғышы</p></div>
+<div class="c"><h3><a data-k="e_coli">Ішек амебасы</a> <i style="font-weight:400;font-size:15px">E. coli</i></h3><p>ауру туғызбайды</p></div>
+<div class="c"><h3><a data-k="e_hart">Гартман амебасы</a> <i style="font-weight:400;font-size:15px">E. hartmanni</i></h3><p>ауру туғызбайды</p></div>
+<div class="c"><h3><a data-k="e_ging">Ауыз қуысының амебасы</a> <i style="font-weight:400;font-size:15px">E. gingivalis</i></h3><p>уақытша патогенді</p></div>
+</div>
+</div>
+<figure class="fig" style="margin:0;flex-direction:column">
+<svg viewBox="0 0 440 360" aria-label="Дизентериялық амебаның ұлпалық формасы, бөліктерін басуға болады">
+<g data-k="ekto" tabindex="0"><path d="M80 170c-10-60 40-110 100-100 30-40 110-30 120 20 60 0 90 60 60 100 30 40-10 100-70 90-30 40-120 40-140-10-60 0-90-60-70-100z" fill="#efe6ff" stroke="#4b2e83" stroke-width="3"/></g>
+<g data-k="endopl" tabindex="0"><path d="M120 175c-5-40 30-75 75-70 25-25 85-15 90 20 40 5 55 45 35 70 15 30-15 65-55 55-25 25-85 25-100-10-40-5-55-40-45-65z" fill="#d9c6f5"/></g>
+<g data-k="psevdopod" tabindex="0"><path d="M350 200c35-5 70 10 75 30s-30 30-70 15" fill="#efe6ff" stroke="#4b2e83" stroke-width="3"/></g>
+<g data-k="yadro" tabindex="0"><circle cx="200" cy="180" r="34" fill="#f5c6da" stroke="#c2255c" stroke-width="3"/></g>
+<g data-k="kariosoma" tabindex="0"><circle cx="200" cy="180" r="7" fill="#c2255c"/></g>
+<g data-k="vakuol" tabindex="0"><circle cx="275" cy="225" r="24" fill="#fff" stroke="#8a6cc0" stroke-width="2"/><circle cx="270" cy="222" r="11" fill="#e03a3a"/><circle cx="150" cy="235" r="16" fill="#fff" stroke="#8a6cc0" stroke-width="2"/><circle cx="150" cy="235" r="8" fill="#e03a3a"/></g>
+<text x="340" y="188" class="lb">жалған аяқ</text>
+<text x="20" y="110" class="lb">эктоплазма</text><path d="M60 115l40 30" stroke="#4b2e83"/>
+<text x="20" y="300" class="lb">эндоплазма</text><path d="M70 290l60-35" stroke="#4b2e83"/>
+<text x="190" y="128" class="lb">ядро</text>
+<text x="212" y="204" class="lb">кариосома</text>
+<text x="300" y="300" class="lb">эритроциттері бар</text><text x="300" y="316" class="lb">ас қорыту вакуолі</text>
+</svg>
+<figcaption class="hint" style="text-align:center">Сурет: <a data-k="f_magna">ұлпалық формасы</a>. Әр бөлігін басыңыз.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 8 E. histolytica cycle -->
+<section class="s" id="s8">
+<div class="in">
+<span class="tag">Тақырып 1.1 · Саркодалар класы</span>
+<h2>Дизентериялық амебаның тіршілік циклы</h2>
+<p style="max-width:820px">Ауру — <a data-k="e_hist">амебиаз</a>. 1875 жылы Ф.А. Леш ашқан. Орналасуы — тоқ ішек. Үш формасы бар:</p>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))">
+<div class="c"><h3><a data-k="f_cista">Циста</a> · 8–15 мкм</h3><p>дөңгелек, 2 қабатты қабық, 4 ядро. Сыртқы ортадан ауыз арқылы түседі.</p></div>
+<div class="c"><h3><a data-k="f_minuta">Қуыстық (f. minuta)</a> · 20 мкм</h3><p>ішек қуысында бактериялармен қоректенеді, иесіне қауіпсіз.</p></div>
+<div class="c" style="background:light-dark(#fbe4ee,#3a1a2c)"><h3><a data-k="f_magna">Ұлпалық (f. magna)</a> · 60 мкм</h3><p>ағза әлсірегенде ішек қабырғасын ерітіп, эритроциттермен қоректенеді.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:22px;font-weight:600">
+<span class="c" style="padding:8px 14px">Циста жұтылады</span>→
+<span class="c" style="padding:8px 14px">Қуыстық форма</span>→
+<span class="c" style="padding:8px 14px;background:light-dark(#fbe4ee,#3a1a2c)">Ұлпалық форма — жара, қанды-шырышты іш өту</span>→
+<span class="c" style="padding:8px 14px">Қайта қуыстық</span>→
+<span class="c" style="padding:8px 14px">Циста нәжіспен шығады</span>
+</div>
+<p class="hint">Науқас тәулігіне 600 млн-ға дейін циста бөледі. Цисталарды <a data-k="mehan">механикалық</a> тасымалдаушылар — шыбын мен тарақан.</p>
+</div>
+</section>
+
+<!-- 9 Comparison amoebas -->
+<section class="s" id="s9">
+<div class="in">
+<span class="tag">Тақырып 1.1 · Ажырату</span>
+<h2>Патогенді амебаны ауру туғызбайтындардан ажырату</h2>
+<div class="scroll">
+<table>
+<tr><th>Белгі</th><th><a data-k="e_hist">E. histolytica</a></th><th><a data-k="e_coli">E. coli</a></th><th><a data-k="e_hart">E. hartmanni</a></th><th><a data-k="e_ging">E. gingivalis</a></th></tr>
+<tr><td>Орналасуы</td><td>тоқ ішек (қуыс, қабырға)</td><td>ішек қуысы</td><td>тоқ ішек қуысы</td><td>ауыз қуысы</td></tr>
+<tr><td>Вегетативті форма</td><td>20–60 мкм, экто- және эндоплазма анық</td><td>20–40 мкм, анық емес</td><td>5–12 мкм, бөлінбейді</td><td>6–30 мкм</td></tr>
+<tr><td>Кариосома</td><td>ядроның дәл ортасында</td><td>ортадан шеткері (эксцентрлі)</td><td>—</td><td>—</td></tr>
+<tr><td>Қорегі</td><td>ұлпалық түрі — эритроциттер</td><td>бактериялар</td><td>бактериялар</td><td>тіс бетіндегі микрофлора</td></tr>
+<tr><td>Цистасы</td><td>8–15 мкм, 4 ядро</td><td>15–30 мкм, 8 ядро</td><td>5–10 мкм, 4 ядро</td><td>түзбейді</td></tr>
+<tr><td>Патогенділігі</td><td style="color:var(--pk);font-weight:600">патогенді — амебиаз</td><td>патогенді емес</td><td>патогенді емес</td><td>уақытша патогенді</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<!-- 10 Balantidium -->
+<section class="s" id="s10">
+<div class="in">
+<span class="tag">Тақырып 1.1 · Инфузориялар класы</span>
+<h2>Ішек балантидийі (Balantidium coli)</h2>
+<div class="g2">
+<div>
+<p><a data-k="infusoria">Инфузориялардың</a> дене пішіні тұрақты, қозғалыс органоиды — <a data-k="kirpikshe">кірпікшелер</a>. Қоректік заттарды <a data-k="cytostom">жасушалық ауыз</a> арқылы ұстайды. Адамда бір ғана түрі паразиттік тіршілік етеді.</p>
+<ul class="l">
+<li>Ауру — <a data-k="b_coli">балантидиаз</a> (балантидиялық дизентерия)</li>
+<li>Вегетативті түрі 50–150 мкм, цистасы 50–70 мкм</li>
+<li>Инвазия көзі — көбінесе <a data-k="rezervuar">шошқалар</a></li>
+<li>Жұғу жолы — <a data-k="aliment">алиментарлық</a></li>
+<li>Көбінесе шошқа фермасының жұмысшылары ауырады</li>
+</ul>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 420 340" aria-label="Балантидий, бөліктерін басуға болады">
+<g data-k="b_coli" tabindex="0"><ellipse cx="200" cy="170" rx="120" ry="140" fill="#e6f0dc" stroke="#4b6b2e" stroke-width="3"/></g>
+<g data-k="kirpikshe" tabindex="0" stroke="#4b6b2e" stroke-width="2">
+<path d="M80 170h-14M86 120l-12-6M86 220l-12 6M110 75l-10-10M110 265l-10 10M155 42l-5-13M155 298l-5 13M200 30v-14M200 310v14M245 42l5-13M245 298l5 13M290 75l10-10M290 265l10 10M314 120l12-6M314 220l12 6M320 170h14"/></g>
+<g data-k="cytostom" tabindex="0"><path d="M150 52c20 30 40 40 50 70" stroke="#4b2e83" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g data-k="makronucl" tabindex="0"><path d="M170 160c0-30 60-40 70-10s-10 70-40 60-30-25-30-50z" fill="#c9b0ef" stroke="#4b2e83" stroke-width="3"/></g>
+<g data-k="mikronucl" tabindex="0"><circle cx="250" cy="200" r="8" fill="#c2255c"/></g>
+<g data-k="vakuol" tabindex="0"><circle cx="150" cy="240" r="16" fill="#fff" stroke="#8a6cc0" stroke-width="2"/><circle cx="150" cy="240" r="7" fill="#e03a3a"/></g>
+<text x="215" y="85" class="lb">цитостом</text>
+<text x="135" y="132" class="lb">макронуклеус</text>
+<text x="262" y="205" class="lb">микронуклеус</text>
+<text x="340" y="100" class="lb">кірпікшелер</text>
+</svg>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 11 Flagellata -->
+<section class="s" id="s11">
+<div class="in">
+<span class="tag">Тақырып 1.2</span>
+<h2>Талшықтылар (Flagellata) класы</h2>
+<div class="g2" style="align-items:start">
+<div>
+<p>Дамудың барлық сатысында дененің алдыңғы ұшында <a data-k="talshyk">талшық</a> болады — қозғалу органоиды. Ол <a data-k="kinetoplast">кинетопласқа</a> бекінеді.</p>
+<p>Денесі <a data-k="pellikula">пелликуламен</a> қапталған. Кейде пелликула мен талшық арасында <a data-k="undul">ундуляциялық мембрана</a> болады, кейбіреулерінде <a data-k="aksostil">аксостиль</a> бар. Бір немесе екі ядро. Көбеюі жыныссыз және жынысты.</p>
+<p>Лейшманияларды 1898 жылы П.Ф. Боровский ашқан.</p>
+</div>
+<div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<div class="c"><h3><a data-k="l_trop">Лейшмания (тері)</a></h3><p>тері лейшманиозы</p></div>
+<div class="c"><h3><a data-k="l_don">Лейшмания (висцералды)</a></h3><p>кала-азар</p></div>
+<div class="c"><h3><a data-k="t_gamb">Трипаносома</a></h3><p>африкалық ұйқы ауруы</p></div>
+<div class="c"><h3><a data-k="t_cruzi">T. cruzi</a></h3><p>Чагас ауруы</p></div>
+<div class="c"><h3><a data-k="lamblia">Лямблия</a></h3><p>лямблиоз</p></div>
+<div class="c"><h3><a data-k="t_vag">Трихомонада</a></h3><p>трихомоноз</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 12 Leishmania -->
+<section class="s" id="s12">
+<div class="in">
+<span class="tag">Тақырып 1.2 · Талшықтылар</span>
+<h2>Лейшманиялар</h2>
+<div class="g2" style="align-items:start">
+<div>
+<p>Жасушаішілік паразиттер, 2–8 мкм. Циклі иелердің алмасуымен екі формада өтеді:</p>
+<ul class="l">
+<li><a data-k="leish_form">Лейшманиялық (талшықсыз)</a> — адам мен омыртқалылардың жасушаларында</li>
+<li><a data-k="lepto_form">Лептомонадалық (талшықты)</a> — жұқтырушы насекомның ішегінде</li>
+</ul>
+<p style="margin-top:10px">Жұқтырушысы — <a data-k="phlebotomus">бәкене шыбындар (москиттер, Phlebotomus)</a>, адамға <a data-k="inokul">шағу арқылы</a> жұғады.</p>
+</div>
+<div class="cards" style="grid-template-columns:minmax(0,1fr)">
+<div class="c"><h3><a data-k="l_trop">Тері лейшманиозы</a></h3><p><i>L. tropica minor / major</i>. Теріде ұзақ жазылмайтын жара. Қалалық (антропоноздық) және ауылдық (зооноздық, «пенде жарасы») түрлері.</p></div>
+<div class="c"><h3><a data-k="l_don">Висцералды (ішкі) лейшманиоз</a></h3><p><i>L. donovani, L. infantum</i>. Бауыр, көкбауыр, сүйек кемігі зақымдалады. Көбінесе 12 жасқа дейінгі балалар. Қызылорда, Шымкент, Алматы облыстарында тіркелген.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 13 Trypanosoma -->
+<section class="s" id="s13">
+<div class="in">
+<span class="tag">Тақырып 1.2 · Талшықтылар</span>
+<h2>Трипаносомалар</h2>
+<div class="g2">
+<div>
+<p><a data-k="t_gamb">Trypanosoma gambiense</a> — африкалық трипаносомоздың (ұйқы ауруының) қоздырғышы. Ұзындығы 13–39 мкм, денесі иілген, артқы ұшы сүйір.</p>
+<p>Жұқтырушысы — <a data-k="tsetse">це-це шыбыны</a>. Қанда, лимфада, жұлын сұйықтығында, мида тіршілік етеді. Ауру 7–10 жылға созылады.</p>
+<p><a data-k="t_cruzi">Trypanosoma cruzi</a> — америкалық трипаносомоз (Чагас ауруы), жұқтырушысы — «сүю» қандаласы.</p>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 440 300" aria-label="Трипаносома, бөліктерін басуға болады">
+<circle cx="70" cy="90" r="34" fill="#f2b8b8" stroke="#d26a6a"/><circle cx="380" cy="230" r="34" fill="#f2b8b8" stroke="#d26a6a"/>
+<g data-k="t_gamb" tabindex="0"><path d="M60 200c40-60 90-10 140-50s90-40 140-20" fill="none" stroke="#9c7cd6" stroke-width="34" stroke-linecap="round"/></g>
+<g data-k="undul" tabindex="0"><path d="M60 185c40-60 90-10 140-50s90-40 140-20" fill="none" stroke="#4b2e83" stroke-width="3" stroke-dasharray="10 6"/></g>
+<g data-k="talshyk" tabindex="0"><path d="M340 130c25 8 50 0 75-12" fill="none" stroke="#4b2e83" stroke-width="4" stroke-linecap="round"/></g>
+<g data-k="yadro" tabindex="0"><ellipse cx="200" cy="158" rx="16" ry="11" fill="#c2255c"/></g>
+<g data-k="kinetoplast" tabindex="0"><circle cx="75" cy="192" r="7" fill="#1b1530"/></g>
+<text x="40" y="250" class="lb">кинетопласт</text>
+<text x="180" y="200" class="lb">ядро</text>
+<text x="220" y="90" class="lb">ундуляциялық мембрана</text>
+<text x="350" y="100" class="lb">талшық</text>
+<text x="20" y="40" class="lb">эритроциттер</text>
+</svg>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 14 Lamblia -->
+<section class="s" id="s14">
+<div class="in">
+<span class="tag">Тақырып 1.2 · Талшықтылар</span>
+<h2>Лямблия (Lamblia intestinalis)</h2>
+<div class="g2">
+<div>
+<p>Ауру — <a data-k="lamblia">лямблиоз</a>. 1859 жылы Д.Ф. Лямбль (Харьков университеті) ашқан.</p>
+<ul class="l">
+<li>Орналасуы — аш ішек (әсіресе он екі елі ішек), өт жолдары</li>
+<li>Вегетативті түрі алмұрт пішінді, 10–18 мкм: 2 ядро, 4 жұп талшық, <a data-k="sorgysh">сорғыш диск</a>, <a data-k="aksostil">аксостиль</a></li>
+<li><a data-k="cista">Цистасы</a> сопақша, 10–14 мкм, пісіп-жетілгенде 4 ядро</li>
+<li><a data-k="antroponoz">Антропоноз</a>, жұғуы — <a data-k="aliment">алиментарлық</a> (лас су, көкөніс, жеміс)</li>
+</ul>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 360 360" aria-label="Лямблия, бөліктерін басуға болады">
+<g data-k="lamblia" tabindex="0"><path d="M100 120c0-55 40-85 80-85s80 30 80 85-45 110-80 140c-35-30-80-85-80-140z" fill="#d7e8f7" stroke="#2e5c83" stroke-width="3"/></g>
+<g data-k="sorgysh" tabindex="0"><path d="M118 110c0-40 30-60 62-60s62 20 62 60-30 40-62 40-62-5-62-40z" fill="#bcd6ef" stroke="#2e5c83" stroke-width="2" stroke-dasharray="6 4"/></g>
+<g data-k="yadro" tabindex="0"><ellipse cx="152" cy="102" rx="16" ry="20" fill="#c2255c"/><ellipse cx="208" cy="102" rx="16" ry="20" fill="#c2255c"/></g>
+<g data-k="aksostil" tabindex="0"><path d="M178 60v220M182 60v220" stroke="#1b1530" stroke-width="2.5"/></g>
+<g data-k="talshyk" tabindex="0" fill="none" stroke="#2e5c83" stroke-width="2.5">
+<path d="M175 280l-15 55M185 280l15 55M120 175c-25 15-45 30-60 60M240 175c25 15 45 30 60 60M140 220c-20 20-30 40-35 70M220 220c20 20 30 40 35 70M150 140c-30-5-55 0-80 15M210 140c30-5 55 0 80 15"/></g>
+<text x="40" y="40" class="lb">2 ядро</text><path d="M75 45l60 45" stroke="#2e5c83"/>
+<text x="250" y="40" class="lb">сорғыш диск</text>
+<text x="196" y="210" class="lb">аксостиль</text>
+<text x="15" y="270" class="lb">4 жұп талшық</text>
+</svg>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 15 Trichomonas -->
+<section class="s" id="s15">
+<div class="in">
+<span class="tag">Тақырып 1.2 · Талшықтылар</span>
+<h2>Трихомонадалар (Trichomonas)</h2>
+<p style="max-width:860px">Тек вегетативті түрде кездеседі, циста түзбейді. Адамда үш түрі паразиттік тіршілік етеді. Ішектегі және ауыздағы түрлері — уақытша (шартты) патогенді.</p>
+<div class="g2" style="align-items:start">
+<div class="cards" style="grid-template-columns:minmax(0,1fr)">
+<div class="c" style="background:light-dark(#fbe4ee,#3a1a2c)"><h3><a data-k="t_vag">Қынап трихомонадасы</a> <i style="font-weight:400;font-size:15px">T. vaginalis</i></h3><p>14–30 мкм. Урогенитальды трихомоноз — <a data-k="kontakt">контактілі</a> (жыныстық) жолмен жұғады.</p></div>
+<div class="c"><h3><a data-k="t_hom">Ішек трихомонадасы</a> <i style="font-weight:400;font-size:15px">T. hominis</i></h3><p>5–15 мкм, тоқ ішекте. Алиментарлық жолмен.</p></div>
+<div class="c"><h3><a data-k="t_tenax">Ауыз трихомонадасы</a> <i style="font-weight:400;font-size:15px">T. tenax</i></h3><p>6–13 мкм, ауыз қуысында, сау адамдардың 30%-ында.</p></div>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 360 340" aria-label="Қынап трихомонадасы, бөліктерін басуға болады">
+<g data-k="t_vag" tabindex="0"><path d="M110 120c0-50 35-70 70-70s75 25 70 80-40 100-70 120c-30-25-70-75-70-130z" fill="#f6dcea" stroke="#8e2a5c" stroke-width="3"/></g>
+<g data-k="undul" tabindex="0"><path d="M245 110c12 20-8 40 4 60s-8 40-15 50" fill="none" stroke="#4b2e83" stroke-width="3" stroke-dasharray="8 5"/></g>
+<g data-k="talshyk" tabindex="0" fill="none" stroke="#4b2e83" stroke-width="2.5"><path d="M170 55c-20-25-35-35-60-40M178 52c-5-25-10-40-25-50M186 52c5-25 15-35 30-45M194 55c15-20 35-30 60-30"/></g>
+<g data-k="yadro" tabindex="0"><ellipse cx="180" cy="100" rx="22" ry="16" fill="#c2255c"/></g>
+<g data-k="aksostil" tabindex="0"><path d="M180 80v230" stroke="#1b1530" stroke-width="3"/></g>
+<text x="40" y="30" class="lb">4 бос талшық</text>
+<text x="255" y="160" class="lb">ундуляциялық</text><text x="255" y="176" class="lb">мембрана</text>
+<text x="100" y="95" class="lb">ядро</text>
+<text x="190" y="290" class="lb">аксостиль</text>
+</svg>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 16 Sporozoa / Plasmodium species -->
+<section class="s" id="s16">
+<div class="in">
+<span class="tag">Тақырып 1.3</span>
+<h2>Споралылар (Sporozoa) класы</h2>
+<p style="max-width:880px">Қозғалу органоидтары болмайды. Дамуы жыныссыз және жынысты көбеюдің кезектесуімен жүреді. Өкілдері: <a data-k="plasmodium">безгек плазмодийі</a>, <a data-k="toxo">токсоплазма</a>, <a data-k="isospora">кокцидиялар</a>.</p>
+<h3 style="font-size:20px;margin:14px 0 10px">Адамға патогенді 4 плазмодий</h3>
+<div class="cards">
+<div class="c"><h3><a data-k="p_vivax">P. vivax</a></h3><p>үш күндік безгек · ұстама 48 сағ сайын</p></div>
+<div class="c"><h3><a data-k="p_malariae">P. malariae</a></h3><p>төрт күндік безгек · ұстама 72 сағ сайын</p></div>
+<div class="c" style="background:light-dark(#fbe4ee,#3a1a2c)"><h3><a data-k="p_falc">P. falciparum</a></h3><p>тропикалық безгек · ең ауыр түрі</p></div>
+<div class="c"><h3><a data-k="p_ovale">P. ovale</a></h3><p>овале-безгек · ұстама 48 сағ сайын</p></div>
+</div>
+<p class="hint">Жұқтырушысы — <a data-k="anopheles">Anopheles масасы</a>. Адам — <a data-k="aralyk">аралық ие</a>, маса — <a data-k="akyrgy">ақырғы ие</a>.</p>
+</div>
+</section>
+
+<!-- 17 Malaria cycle -->
+<section class="s" id="s17">
+<div class="in">
+<span class="tag">Тақырып 1.3 · Безгек плазмодийі</span>
+<h2>Безгек плазмодийінің тіршілік циклы</h2>
+<div class="g2">
+<div>
+<p>Адам ағзасында — жыныссыз көбею, <a data-k="shizogonia">шизогония</a>: алдымен <a data-k="tkan">ұлпалық (бауырлық) цикл</a>, кейін <a data-k="eritro">эритроцитарлық цикл</a>.</p>
+<p>Масада — жынысты көбею, <a data-k="sporogonia">спорогония</a>: 7–40 күн, ауа температурасына байланысты.</p>
+<p>Ұстама мерозоиттер эритроциттерден қанға шыққанда, улы заттармен бірге басталады — <a data-k="malaria_pat">патогенезі</a>.</p>
+<p class="hint">Схемадағы әр сатыны басыңыз.</p>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 460 440" aria-label="Безгек циклының схемасы, сатыларын басуға болады">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#4b2e83"/></marker></defs>
+<rect x="10" y="10" width="440" height="200" rx="18" fill="light-dark(#fff,#1b1529)" stroke="#c9b8e8"/>
+<text x="24" y="34" class="lb">Адам — аралық ие</text>
+<rect x="10" y="230" width="440" height="200" rx="18" fill="light-dark(#fff,#1b1529)" stroke="#e9b6c8"/>
+<text x="24" y="254" style="fill:var(--pk);font-size:13px">Anopheles масасы — ақырғы ие</text>
+<g fill="none" stroke="#4b2e83" stroke-width="2" marker-end="url(#ar)">
+<path d="M60 330V170"/><path d="M95 120h40"/><path d="M220 120h40"/><path d="M345 120h20"/><path d="M405 150v200"/><path d="M360 380h-40"/><path d="M230 380h-40"/><path d="M110 380H95"/>
+<path d="M300 90c0-40 60-40 60 0" stroke-dasharray="4 4"/></g>
+<g data-k="sporozoit" tabindex="0"><rect x="22" y="100" width="76" height="46" rx="10" fill="#e9defa"/><text x="31" y="128">Спорозоит</text></g>
+<g data-k="tkan" tabindex="0"><rect x="138" y="96" width="84" height="54" rx="10" fill="#e9defa"/><text x="150" y="120">Бауыр:</text><text x="150" y="138" class="lb">ұлпалық шизонт</text></g>
+<g data-k="eritro" tabindex="0"><rect x="262" y="96" width="86" height="54" rx="10" fill="#f6d4d4"/><text x="270" y="118">Эритроцит:</text><text x="270" y="138" class="lb">сақина → шизонт</text></g>
+<g data-k="merozoit" tabindex="0"><rect x="268" y="40" width="96" height="30" rx="10" fill="#f6d4d4"/><text x="282" y="60">мерозоиттер</text></g>
+<g data-k="gametocit" tabindex="0"><rect x="366" y="96" width="78" height="54" rx="10" fill="#fde2ec"/><text x="372" y="128">Гаметоцит</text></g>
+<g data-k="sporogonia" tabindex="0"><rect x="360" y="356" width="80" height="46" rx="10" fill="#fde2ec"/><text x="371" y="384">Гаметалар</text></g>
+<g data-k="ookineta" tabindex="0"><rect x="232" y="356" width="88" height="46" rx="10" fill="#fde2ec"/><text x="241" y="377">Зигота →</text><text x="241" y="394" class="lb">оокинета</text></g>
+<g data-k="oocista" tabindex="0"><rect x="112" y="356" width="80" height="46" rx="10" fill="#fde2ec"/><text x="124" y="384">Ооциста</text></g>
+<g data-k="sporozoit" tabindex="0"><rect x="16" y="330" width="80" height="72" rx="10" fill="#e9defa"/><text x="24" y="356">Сілекей</text><text x="24" y="374">безіндегі</text><text x="24" y="392" class="lb">спорозоиттер</text></g>
+<text x="66" y="255" class="lb" transform="rotate(-90 66 255)">шағу</text>
+<text x="412" y="250" class="lb">шағу</text>
+</svg>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 18 Toxo & Coccidia -->
+<section class="s" id="s18">
+<div class="in">
+<span class="tag">Тақырып 1.3 · Споралылар</span>
+<h2>Токсоплазма және кокцидиялар</h2>
+<div class="g2" style="align-items:start">
+<div class="c" style="padding:22px">
+<h3 style="font-size:24px"><a data-k="toxo">Toxoplasma gondii</a></h3>
+<p style="color:var(--ink);margin-top:8px">Токсоплазмоздың қоздырғышы. Жарты ай (апельсин бөлігі) тәрізді, 4–7 мкм. Жасуша ішінде көбейіп, <a data-k="pseudocysta">псевдоциста</a> түзеді.</p>
+<ul class="l" style="font-size:16px">
+<li>Ақырғы ие — <b>мысық</b> (ішегінде жынысты көбейеді, ооциста шығарады)</li>
+<li>Аралық ие — адам, сүтқоректілер, құстар</li>
+<li><a data-k="antropozoonoz">Антропозооноз</a>; туа біткен және жүре пайда болған түрлері</li>
+<li>Жұғуы: ет арқылы, кір қол, жарақаттанған тері, ұрыққа жатыр арқылы</li>
+</ul>
+</div>
+<div class="c" style="padding:22px">
+<h3 style="font-size:24px"><a data-k="isospora">Isospora belli</a></h3>
+<p style="color:var(--ink);margin-top:8px">Ішек кокцидиозының қоздырғышы. Ішек қабырғасында жыныссыз және жынысты көбейеді.</p>
+<ul class="l" style="font-size:16px">
+<li>Сыртқа сопақша <a data-k="oocista">ооциста</a> (20–30 мкм) бөлінеді, 2–3 күннен кейін инвазиялық болады</li>
+<li>Жұғуы — <a data-k="aliment">алиментарлық</a></li>
+<li>Белгісі — қанды-шырышты іш өту (кокцидиялық дизентерия)</li>
+<li>Диагностикасы — нәжісті микроскопиялау</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 19 Summary -->
+<section class="s" id="s19">
+<div class="in">
+<span class="tag">Қорытынды</span>
+<h2>Адамның қарапайымдылары: жиынтық кесте</h2>
+<div class="scroll">
+<table>
+<tr><th>Қоздырғыш</th><th>Ауру</th><th>Орналасуы</th><th>Жұғу жолы</th><th>Диагностика</th></tr>
+<tr><td><a data-k="e_hist">E. histolytica</a></td><td>амебиаз</td><td>тоқ ішек</td><td>алиментарлық</td><td>нәжіс: ұлпалық форма, 4 ядролы циста</td></tr>
+<tr><td><a data-k="b_coli">B. coli</a></td><td>балантидиаз</td><td>тоқ ішек</td><td>алиментарлық</td><td>нәжіс: вегетативті форма, циста</td></tr>
+<tr><td><a data-k="l_trop">L. tropica</a></td><td>тері лейшманиозы</td><td>тері</td><td>трансмиссивті (москит)</td><td>жара қырындысы</td></tr>
+<tr><td><a data-k="l_don">L. donovani</a></td><td>висцералды лейшманиоз</td><td>бауыр, көкбауыр, сүйек кемігі</td><td>трансмиссивті (москит)</td><td>төс сүйегінің пунктаты</td></tr>
+<tr><td><a data-k="t_gamb">T. gambiense</a></td><td>ұйқы ауруы</td><td>қан, лимфа, ми</td><td>трансмиссивті (це-це)</td><td>қан, жұлын сұйықтығы</td></tr>
+<tr><td><a data-k="lamblia">L. intestinalis</a></td><td>лямблиоз</td><td>он екі елі ішек, өт жолы</td><td>алиментарлық</td><td>дуоденалды сөл, нәжіс</td></tr>
+<tr><td><a data-k="t_vag">T. vaginalis</a></td><td>урогенитальды трихомоноз</td><td>зәр-жыныс жолдары</td><td>контактілі (жыныстық)</td><td>бөлінді жағындысы</td></tr>
+<tr><td><a data-k="plasmodium">Plasmodium spp.</a></td><td>безгек</td><td>бауыр, эритроциттер</td><td>трансмиссивті (Anopheles)</td><td>қан жағындысы, қалың тамшы</td></tr>
+<tr><td><a data-k="toxo">T. gondii</a></td><td>токсоплазмоз</td><td>ми, бауыр, лимфа түйіндері</td><td>алиментарлық, контактілі, трансплацентарлы</td><td>серология, микроскопия</td></tr>
+<tr><td><a data-k="isospora">I. belli</a></td><td>кокцидиоз</td><td>ішек қабырғасы</td><td>алиментарлық</td><td>нәжіс: ооциста</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+</main>
+
+<style>
+#nav{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 6px 24px #0002;z-index:5}
+#nav button{all:unset;cursor:pointer;min-width:44px;height:44px;border-radius:999px;display:grid;place-items:center;font-size:20px;color:var(--vi)}
+#nav button:hover,#nav button:focus-visible{background:var(--lil)}
+#cnt{font-size:14px;font-weight:600;color:var(--mut);min-width:64px;text-align:center}
+#tip{position:fixed;z-index:20;max-width:320px;background:var(--ink);color:var(--bg);padding:10px 13px;border-radius:10px;font-size:14px;line-height:1.45;pointer-events:none;opacity:0;transition:opacity .12s}
+#tip b{display:block;font-size:15px;margin-bottom:3px}
+#tip i{display:block;opacity:.7;margin-top:6px;font-size:12.5px;font-style:normal}
+#ov{position:fixed;inset:0;background:#0006;z-index:30;display:none}
+#pn{position:fixed;top:0;right:0;height:100%;width:min(560px,100%);background:var(--card);z-index:31;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:-10px 0 40px #0003}
+#pn.o{transform:none}
+#ph{display:flex;align-items:start;gap:10px;padding:20px 20px 14px;background:var(--vi);color:light-dark(#fff,#140f20)}
+#ph h3{font-size:26px;flex:1}
+#ph small{display:block;font-family:Inter;font-weight:500;font-size:15px;opacity:.85;margin-top:6px;font-style:italic}
+#ph button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font-size:22px;flex:none}
+#ph button:hover,#ph button:focus-visible{background:#fff3}
+#pb{overflow-y:auto;padding:16px 22px 30px}
+#pb .lead{font-size:17.5px;font-weight:500;margin-bottom:14px}
+#pb h4{font-size:14px;color:var(--pk);margin:16px 0 4px;font-weight:700}
+#pb p{font-size:16px;margin:0}
+</style>
+<nav id="nav" aria-label="Слайдтар">
+<button id="pv" aria-label="Алдыңғы слайд">←</button>
+<span id="cnt">1 / 19</span>
+<button id="nx" aria-label="Келесі слайд">→</button>
+<button id="fs" aria-label="Толық экран" title="Толық экран">⛶</button>
+</nav>
+<div id="tip" role="tooltip"></div>
+<div id="ov"></div>
+<aside id="pn" role="dialog" aria-modal="true" aria-labelledby="pt">
+<div id="ph"><button id="bk" aria-label="Артқа" style="visibility:hidden">←</button><h3 id="pt"></h3><button id="cl" aria-label="Жабу">✕</button></div>
+<div id="pb"></div>
+</aside>
+
+<script>
+{
+const T={
+parazitizm:["Паразитизм","Parasitismus","Бір түр (паразит) екінші түрді (иесін) мекен ортасы және қорек көзі ретінде пайдаланатын қарым-қатынас түрі.",[["Анықтамасы","Әртүрлі түрлердің бірі паразит, екіншісі ие болатын ағзалар арасындағы ерекше қарым-қатынас. Паразит иесін өмір сүру ортасы және қоректену көзі ретінде пайдаланады."],["Мекені","Паразиттер адамның барлық мүшелері мен ұлпаларында тіршілік ете алады."],["Иесіне әсері","Мүшелерді улайды (токсикалық әсер), тітіркендіреді, механикалық жарақаттайды, мүшелердің жұмысын бұзады, қоректік заттардың сіңірілуін төмендетеді, аномалиялардың дамуына себеп болады, кейде өлімге әкеледі."],["Паразиттердің топтары","{{nagyz|Нағыз}}, {{zhalgan|жалған}}, {{turakty|тұрақты}}, {{uakytsha|уақытша}}, {{syrtky|сыртқы}} және {{endo|ішкі (эндопаразиттер)}}."],["Даму циклі","Паразиттің биологиялық циклі бір немесе бірнеше иенің ағзасында өтеді: {{akyrgy|ақырғы}}, {{aralyk|аралық}}, {{rezervuar|резервуарлық}} иелер."]]],
+nagyz:["Нағыз паразиттер","","Тек паразиттік өмір сүретін ағзалар; иесіз тіршілік ете алмайды.",[["Анықтамасы","Тек қана паразиттік өмір сүретін ағзалар. Еркін тіршілік ету формасы жоқ."],["Мысалдар","{{e_hist|Дизентериялық амеба}}, {{plasmodium|безгек плазмодийі}}, {{lamblia|лямблия}}."]]],
+zhalgan:["Жалған паразиттер","","Еркін тіршілік ететін, басқа ағзаның денесіне кездейсоқ түсіп, паразитке айналатын ағзалар.",[["Анықтамасы","Әдетте еркін өмір сүретін ағзалар. Басқа ағзаның денесіне кездейсоқ түскенде паразиттік тіршілікке ауысады."],["Мысал","Кейбір шыбындардың дернәсілдері ағзаға кездейсоқ түсіп, уақытша паразиттік тіршілік етуі мүмкін."]]],
+turakty:["Тұрақты паразиттер","","Иесін мекен және қорек көзі ретінде пайдаланатын, әдетте иесінен өмір бойы кетпейтін ағзалар.",[["Анықтамасы","Иесін өмір сүру ортасы және қоректік көзі ретінде пайдаланады. Әдетте олар иесінен өмір бойы кетпейді."],["Мысалдар","Ішек қарапайымдылары ({{lamblia|лямблия}}, {{e_hist|амебалар}}), биттер."]]],
+uakytsha:["Уақытша паразиттер","","Иесін тек қорек ретінде пайдаланады, өмірінің көп бөлігін еркін өткізеді.",[["Анықтамасы","Иесін тек қорек көзі ретінде пайдаланатын ағзалар. Өмірінің көп бөлігін еркін жағдайда өткізеді."],["Мысалдар","Қан сорғыш насекомдар: масалар ({{anopheles|Anopheles}}), {{phlebotomus|бәкене шыбындар}}, {{tsetse|це-це шыбыны}}, кенелер."]]],
+syrtky:["Сыртқы паразиттер","Эктопаразиттер","Иесінің дене бетінде тіршілік ететін организмдер.",[["Анықтамасы","Иесінің денесінің бетінде (терісінде, түктерінде) тіршілік етеді."],["Мысалдар","Биттер, бүргелер, кенелер."]]],
+endo:["Эндопаразиттер","Ішкі паразиттер","Иесінің мүшелерінің ішінде өмір сүретін ағзалар.",[["Анықтамасы","Иесінің мүшелерінің ішінде өмір сүреді."],["Бөлінуі","Терінің ішкі қабаттарындағылар (мысалы, {{l_trop|тері лейшманиясы}}), қуыстық (ішек қуысындағы {{lamblia|лямблия}}, {{e_coli|ішек амебасы}}) және ұлпалық (жасуша, тін ішіндегі {{plasmodium|плазмодий}}, {{toxo|токсоплазма}})."]]],
+akyrgy:["Ақырғы (негізгі) ие","","Денесінде паразит жыныстық жолмен көбейіп, жетілетін ағза.",[["Анықтамасы","Денесінде паразиттер жыныстық жолмен көбейіп, жетілетін ағза."],["Мысалдар","{{plasmodium|Безгек плазмодийі}} үшін — {{anopheles|Anopheles масасы}}; {{toxo|токсоплазма}} үшін — мысық."]]],
+aralyk:["Аралық ие","","Паразит дернәсілдік сатыда болатын немесе жыныссыз жолмен көбейетін ағза.",[["Анықтамасы","Денесінде паразиттер дернәсілдік сатысы түрінде өтетін немесе жыныссыз жолмен көбейетін ағза."],["Мысалдар","Безгек плазмодийі үшін — адам (мұнда {{shizogonia|шизогония}} жүреді). Токсоплазма үшін — адам, сүтқоректілер, құстар."]]],
+rezervuar:["Резервуарлық ие","","Денесінде паразит өзгеріссіз тіршілік етіп, сақталатын ағза; инвазияның көзі.",[["Анықтамасы","Денесінде паразиттер өзгеріссіз өмір сүретін ағзалар. Олар табиғатта қоздырғышты сақтап, адамға жұғу көзі болады."],["Мысалдар","Шошқа — {{b_coli|балантидий}}; кеміргіштер (сарышұнақ, құмтышқан) — {{l_trop|тері лейшманиозы}}; ит пен түлкі — {{l_don|висцералды лейшманиоз}}; жабайы тұяқтылар мен ірі қара — {{t_gamb|трипаносома}}."]]],
+atau:["Аурулардың аталуы","","Ауру атауы қоздырғыш туысының латынша атауының түбіріне -аз, -ез, -оз жұрнақтарын қосу арқылы жасалады.",[["Ережесі","Аурулардың аттары ауру қоздырғыштарының туысының латынша аттарының түбіріне -аз, -ез, -оз деген жұрнақтар қосу арқылы аталады."],["Мысалдар","Амеба → амебиаз; лейшмания → лейшманиоз; лямблия → лямблиоз; балантидий → балантидиаз; трихомонада → трихомоноз; токсоплазма → токсоплазмоз."],["Жіктелуі","Аурулар иелерінің құрамына, қоздырғыштың табиғатына, этиологиясына, таралу жолдарына (эпидемиологиясына) қарай бөлінеді: {{antroponoz|антропоноздық}}, {{zoonoz|зооноздық}}, {{antropozoonoz|антропозооноздық}}."]]],
+invazia:["Инвазия","Invasio","Жануар мен адамның паразитпен зақымдануы.",[["Анықтамасы","Жануарлардың паразитпен зақымдануын инвазия деп атайды, ал қоздырғыштардың иесіне кіру сатысын инвазиялық саты деп атайды."],["Инвазиялық аурулар","Қоздырғыштары жануар ағзаларынан: қарапайымдылардан, құрттардан, буынаяқтылардан тұрады."],["Ену жолдары","{{aliment|Алиментарлық}}, {{kontakt|контактілі}}, {{transmiss|трансмиссивті}}."]]],
+antroponoz:["Антропоноздық аурулар","","Қоздырғыштары тек адамда болатын аурулар; инвазия көзі — тек адам.",[["Анықтамасы","Ауру қоздырғыштары тек қана адамдарда болатын аурулар."],["Мысалдар","{{e_hist|Амебиаз}}, {{lamblia|лямблиоз}}, {{t_vag|урогенитальды трихомоноз}}, {{l_trop|қалалық тері лейшманиозы}}, {{plasmodium|безгек}} (резервуары — тек адам)."]]],
+zoonoz:["Зооноздық аурулар","","Қоздырғыштары тек жануарларда болатын аурулар.",[["Анықтамасы","Ауру қоздырғыштары тек қана жануарларда болатын аурулар."],["Ескерту","Кейбір әдебиеттерде «зооноз» деп жануарлардан адамға жұғатын ауруларды да атайды; бұл жағдайда ол антропозоонозға жақын."]]],
+antropozoonoz:["Антропозооноздық аурулар","","Қоздырғыштары адамда да, жануарларда да кездесетін аурулар.",[["Анықтамасы","Ауру қоздырғыштары адам ағзасында да, жануарларда да кездеседі."],["Мысалдар","{{b_coli|Балантидиаз}}, {{l_don|висцералды лейшманиоз}}, {{t_gamb|африкалық трипаносомоз}}, {{toxo|токсоплазмоз}}."]]],
+aliment:["Алиментарлық жол","","Инвазия тамақпен, сумен, кір қолмен жұғады.",[["Анықтамасы","Инвазиялық бастама ағзаға ауыз арқылы: тамақпен, сумен, кір қолмен енеді."],["Мысалдар","{{e_hist|Амебиаз}}, {{lamblia|лямблиоз}}, {{b_coli|балантидиаз}}, {{toxo|токсоплазмоз}}, {{isospora|кокцидиоз}}."],["Алдын алу","Қол жуу, тағамды термиялық өңдеу, су көздерін бақылау, тағамды шыбындардан қорғау."]]],
+kontakt:["Контактілі жол","","Жарақаттанған тері арқылы пассивті ену немесе белсенді ену (жыныстық жанасу, тері арқылы).",[["Анықтамасы","Пассивті — жарақаттанған жерден ену; белсенді — жынысты жанасуда, тері арқылы ену."],["Мысалдар","{{t_vag|Урогенитальды трихомоноз}} (жыныстық жол), {{toxo|токсоплазмоз}} (зақымданған етпен жарақатталған тері арқылы)."]]],
+transmiss:["Трансмиссивті жол","","Қоздырғышты жұқтырушылар (тасымалдаушылар) — әдетте буынаяқтылар арқылы жұғады.",[["Анықтамасы","Инвазия жұқтырушы-тасымалдаушылар арқылы беріледі. Трансмиссивті аурулардың қоздырғыштарын жұқтырушылар әдетте буынаяқтылар болып табылады."],["Енгізу тәсілдері","{{inokul|Инокуляция}} — шағу арқылы; {{kontamin|контаминация}} — жұқтырушының денесімен жанасу арқылы."],["Мысалдар","{{plasmodium|Безгек}} ({{anopheles|Anopheles}}), {{l_don|лейшманиоздар}} ({{phlebotomus|москиттер}}), {{t_gamb|ұйқы ауруы}} ({{tsetse|це-це}}), {{t_cruzi|Чагас ауруы}} (қандалалар)."]]],
+inokul:["Инокуляция","","Жұқтырушы паразитті иесіне шағу арқылы енгізуі.",[["Анықтамасы","Жұқтырушы иесіне паразитті шағу арқылы (сілекеймен немесе тұмсығы арқылы) енгізеді."],["Мысалдар","Anopheles масасы — {{sporozoit|спорозоиттерді}}; москит — лейшманияларды; це-це шыбыны — трипаносомаларды."]]],
+kontamin:["Контаминация","","Жұқтырушының денесімен немесе бөлінділерімен жанасу арқылы паразиттің енуі.",[["Анықтамасы","Паразит иесіне жұқтырушының денесімен жанасу арқылы (оны езгенде, нәжісі шағылған жерге немесе кілегейге түскенде) енеді."],["Мысал","{{t_cruzi|T. cruzi}} — «сүю» (триатомдық) қандаласының нәжісімен."]]],
+specif:["Спецификалық жұқтырушылар","","Денесінде қоздырғыш тіршілік циклінің бір бөлігін өтетін немесе көбейетін жұқтырушылар.",[["Анықтамасы","Егер денесінде қоздырғыштар тіршілік циклының бір бөлігін өткізсе немесе көбейсе — спецификалық жұқтырушы. Олар сонымен қатар паразиттердің иелері де болады."],["Мысалдар","{{anopheles|Anopheles масасы}} (плазмодий), {{phlebotomus|бәкене шыбын}} (лейшмания), {{tsetse|це-це шыбыны}} (трипаносома)."]]],
+mehan:["Механикалық жұқтырушылар","","Денесінде қоздырғыштар өзгеріске ұшырамайды, тек тасымалданады.",[["Анықтамасы","Денесінде қоздырғыштар өзгеріске ұшырамайтын жұқтырушылар. Олар қоздырғышты аяқтарында, денесінде немесе ішегінде өзгеріссіз тасиды."],["Мысал","Шыбындар мен тарақандар {{e_hist|дизентериялық амеба}} цисталарын тағамға тасымалдайды."]]],
+oshak:["Аурудың ошағы","","Қоздырғыштар таралған территория.",[["Анықтамасы","Қоздырғыштар таралған территория аурудың ошағы деп аталады."],["Түрлері","Иесіне байланысты үш топқа бөлінеді: {{antropik|антропикалық}}, {{tabigi|табиғи}}, {{aralas|аралас}}."]]],
+antropik:["Антропикалық ошақ","","Паразиттің циклында адам және үй жануарлары болады.",[["Анықтамасы","Паразиттің биологиялық циклында адамдар және үй жануарлары болады."],["Мысалдар","Висцералды лейшманиоздың антропиялық ошағы (резервуары — адам мен ит); қалалық тері лейшманиозы."]]],
+tabigi:["Табиғи ошақ","","Паразиттің циклында тек жабайы жануарлар болады.",[["Анықтамасы","Паразиттің биологиялық циклында тек жабайы жануарлар орын алады. Адам ошаққа кездейсоқ түскенде ауырады."],["Мысалдар","Ауылдық тері лейшманиозы (кеміргіштер), африкалық трипаносомоз (жабайы тұяқтылар)."]]],
+aralas:["Аралас ошақ","","Циклында үй және жабайы жануарлар, тұрғындар болады.",[["Анықтамасы","Паразиттің биологиялық циклында үй және жабайы жануарлар және тұрғындар болып саналады."],["Мысал","Токсоплазмоз — антропиялық және табиғи ошақтары бар."]]],
+aldyn:["Аурулардың алдын алуы","Профилактика","Паразитарлық аурулардың алдын алу шараларының жүйесі.",[["Анықтамасы","Алдын алу — шаралар жүйесі. Негізгі бағыты — адам ағзасына ену жолдарын азайту, сонымен қатар жануарлар ағзасындағы паразиттерді жою."],["Жеке шаралар","Қол жуу, тағамды термиялық өңдеу, жеке гигиена, жұқтырушылардың шағуынан қорғану."],["Қоғамдық шаралар","Су көздерін бақылау, қоғамдық тамақтану жұмысшыларын тексеру, науқастарды анықтап емдеу, жұқтырушылар мен резервуар жануарлармен күрес."]]],
+med_parazit:["Медициналық паразитология","","Адам паразиттерін және паразиттік аурулардың диагностикасын, емін, алдын алуын зерттейтін ғылым.",[["Зерттейтіні","Адам паразиттерінің морфологиясын, биологиясын, патогендік маңызын және паразиттік аурулардың диагностикалық, емдеу және профилактикалық әдістерін."],["Бөлімдері","{{protozool|Медициналық протозоология}}, {{gelmint|медициналық гельминтология}}, {{arahno|медициналық арахноэнтомология}}."]]],
+protozool:["Медициналық протозоология","","Адамда протозооноздарды тудыратын Қарапайымдылар типінің паразиттерін зерттейді.",[["Зерттейтіні","Адамда паразитарлық ауру — протозоонозды тудыратын {{protozoa|Қарапайымдылар}} типінің паразиттерін."],["Маңызы","Паразиттердің даму циклін, жұқтыру жолдарын, эпидемиологиясын білу диагностикаға, емдеуге, алдын алуға қажет."]]],
+gelmint:["Медициналық гельминтология","","Гельминтоздарды тудыратын Жалпақ және Жұмыр құрттар типінің паразиттерін зерттейді.",[["Зерттейтіні","Адамда паразитарлық ауру — гельминтоздарды тудыратын Жалпақ және Жұмыр құрттар типінің паразиттерін."]]],
+arahno:["Медициналық арахноэнтомология","","Буынаяқтылар типіне жататын трансмиссивті аурулардың паразиттері мен тасымалдаушыларын зерттейді.",[["Зерттейтіні","Буынаяқтылар типіне жататын адамдағы трансмиссивті аурулардың паразиттері мен тасымалдаушыларын: кенелер, масалар, москиттер, шыбындар, биттер, бүргелер."]]],
+protozoa:["Қарапайымдылар","Protozoa","Бір жасушадан тұратын ағзалар; адамда 4 класының өкілдері паразиттік тіршілік етеді.",[["Құрылысы","Бір жасушадан тұрады. Цитоплазмасы {{ekto|эктоплазмаға}} — тығызырақ, ақшыл сыртқы қабатқа және {{endopl|эндоплазмаға}} — ішкі түйіршікті қабатқа бөлінеді. Эндоплазмада бір немесе бірнеше ядро орналасқан."],["Қозғалуы","{{psevdopod|Жалған аяқтармен}}, {{talshyk|талшықтармен}}, {{kirpikshe|кірпікшелермен}}."],["Қоректенуі","Гетеротрофты. Голозоидты — қоректі жалған аяқтармен, жасушалық ауызбен ұстайды; осмостық — бүкіл денесімен сорады."],["Тіршілік процестері","Тыныс алу, кереңсіз заттарды шығару, осмостық реттеу — жиырылғыш вакуоль арқылы. Көбеюі жынысты және жыныссыз. Денесінің тұрқы 30–50 мкм дейін."],["Өмірлік циклы","Екі түрі: {{vegetativ|вегетативті}} және {{cista|циста}}."],["Адамдағы түрлері","Ауыз қуысында — 2 түр, қанда және тінде — 10, жыныс мүшелерінде — 1, ішекте — 12 түр."],["Кластары","{{sarcodina|Саркодалар}}, {{infusoria|инфузориялар}}, {{flagellata|талшықтылар}}, {{sporozoa|споралылар}}."]]],
+ekto:["Эктоплазма","","Цитоплазманың тығызырақ, ақшыл сыртқы қабаты.",[["Анықтамасы","Цитоплазманың тығызырақ және ақшыл сыртқы қабаты."],["Диагностикалық маңызы","{{f_magna|Дизентериялық амебаның ұлпалық түрінде}} экто- және эндоплазма анық көрінеді; {{e_coli|ішек амебасында}} анық байқалмайды; {{e_hart|Гартман амебасында}} мүлде бөлінбейді."]]],
+endopl:["Эндоплазма","","Цитоплазманың ішкі түйіршікті қабаты; ядро мен вакуольдер осында.",[["Анықтамасы","Цитоплазманың ішкі түйіршікті қабаты. Онда ядро(лар), {{vakuol|ас қорыту вакуольдері}}, жиырылғыш вакуоль орналасады."]]],
+vegetativ:["Вегетативті форма","Трофозоит","Белсенді қоректену және көбею процестерімен сипатталатын форма.",[["Анықтамасы","Өмірлік циклдің белсенді қоректенетін, қозғалатын және көбейетін сатысы."],["Ерекшелігі","Сыртқы ортада тез өледі, сондықтан негізінен иесінің ағзасында болады. Ауруды көбіне осы форма тудырады (мысалы, {{f_magna|амебаның ұлпалық түрі}})."]]],
+cista:["Циста","Cysta","Қозғалмайтын, дөңгелек пішінді, зат алмасуы төмен, қатты қабатпен қапталған форма.",[["Анықтамасы","Қозғалмайтын, доңғалақ пішінді, зат алмасуы төмен, қатты қабатпен қапталған форма."],["Маңызы","Сыртқы ортада ұзақ сақталады — паразиттердің таралуын және адамның жұқтырылуын қамтамасыз етеді. Көбіне инвазиялық саты."],["Мысалдар","{{f_cista|Дизентериялық амеба}} — 4 ядро; {{e_coli|ішек амебасы}} — 8 ядро; {{lamblia|лямблия}} — 4 ядро. {{t_vag|Трихомонадалар}} мен {{e_ging|ауыз амебасы}} циста түзбейді."]]],
+incist:["Инцистирлену","","Қарапайымдылардың циста түзуі — сыртқы ортада болу формасы.",[["Анықтамасы","Қарапайымдылардың цистаға айналуы — сыртқы ортада болу формасы, паразиттердің таралуы және адамның зақымдану ошағы ретінде маңызды."],["Қайда жүреді","Мысалы, дизентериялық амеба ішектің төменгі бөлігінде цистаға айналып, сыртқа шығарылады."]]],
+sarcodina:["Саркодалар класы","Sarcodina, жалғанаяқтылар","Дене пішіні тұрақсыз, жалған аяқтармен қозғалатын қарапайымдылар.",[["Сипаттамасы","Дене пішіні тұрақты болмайды. Қозғалу және қоректік заттарды ұстау үшін {{psevdopod|жалған аяқтары}} болады. Биологиялық циклі вегетативті және циста түрінде өтеді."],["Адамдағы өкілдері","{{e_hist|Дизентериялық амеба}} (патогенді), {{e_coli|ішек амебасы}}, {{e_hart|Гартман амебасы}}, {{e_ging|ауыз қуысының амебасы}}."],["Диагностикасы","Дизентериялық, Гартман амебаларының вегетативті және циста сатыларын табу арқылы қойылады."]]],
+infusoria:["Инфузориялар класы","Infusoria, Ciliophora","Дене пішіні тұрақты, кірпікшелермен қозғалатын қарапайымдылар.",[["Сипаттамасы","Дене пішіні тұрақты. Қозғалыс органоиды — {{kirpikshe|кірпікшелер}}. Қоректік заттарды {{cytostom|жасушалық аузымен}} ұстайды. Үлкен {{makronucl|вегетативті}} және кіші {{mikronucl|генеративті}} ядролары болады."],["Адамдағы өкілі","Адамда тек бір түрі паразиттік тіршілік етеді — {{b_coli|ішек балантидийі}}."]]],
+flagellata:["Талшықтылар класы","Flagellata","Дамудың барлық сатысында немесе бір сатысында талшығы бар қарапайымдылар.",[["Сипаттамасы","Дене алдыңғы ұшында цитоплазманың жіңішке жіп тәрізді өсіндісі — {{talshyk|талшық}} болады. Ол {{kinetoplast|кинетопласқа}} бекінеді. Денесі {{pellikula|пелликуламен}} қапталған; кейде {{undul|ундуляциялық мембрана}}, {{aksostil|аксостиль}} болады. 1–2 ядро. Көбеюі жыныссыз және жынысты."],["Адамдағы өкілдері","{{l_trop|Лейшманиялар}}, {{t_gamb|трипаносомалар}}, {{lamblia|лямблия}}, {{t_vag|трихомонадалар}}."],["Медициналық маңызы","Көптеген мүшелер мен тіндерді зақымдайтын қауіпті аурулар тудырады; олардың арасында табиғи-ошақтық және трансмиссивті аурулар бар."],["Диагностикасы","Лейшманияның талшықсыз сатысын, трипаносома мен трихомонаданың талшықты сатыларын, лямблияның цистасы мен талшықты түрлерін табу арқылы."]]],
+sporozoa:["Споралылар класы","Sporozoa","Қозғалу органоидтары жоқ, жыныссыз және жынысты көбеюі кезектесетін паразиттер.",[["Сипаттамасы","Қозғалысқа келтіретін органоидтары болмайды. Биологиялық дамуы жыныссыз ({{shizogonia|шизогония}}) және жынысты ({{sporogonia|спорогония}}) жолдардың кезектесуімен жүреді. Барлығы паразиттер."],["Циклінің сатылары","{{sporozoit|Спорозоит}}, {{merozoit|мерозоит}}, {{gametocit|гаметоцит}}, гамета, {{ookineta|оокинета}}, {{oocista|ооциста}}."],["Адамдағы өкілдері","{{plasmodium|Безгек плазмодийі}}, {{toxo|токсоплазма}}, {{isospora|кокцидиялар}}."]]],
+e_hist:["Дизентериялық амеба","Entamoeba histolytica","Амебиаздың (амебалық дизентерияның) қоздырғышы; тоқ ішекте тіршілік етеді.",[["Ауруы","Амебиаз (амебалық дизентерия)."],["Ашылуы","1875 жылы Петербург ғалымы Ф.А. Леш ашқан."],["Орналасуы","Адамның тоқ ішегі."],["Географиялық таралуы","Барлық жерде таралған. Қазақстанның оңтүстік аймағында жиі кездеседі."],["Морфологиясы","Үш түрі бар: {{f_magna|ұлпалық (f. magna)}} — 60 мкм, эритроциттермен қоректенеді; {{f_minuta|ішек қуыстық (f. minuta)}} — 20 мкм, бактериялармен қоректенеді; {{f_cista|циста}} — 8–15 мкм, 4 ядролы. Ядросы ірі, {{kariosoma|кариосомасы}} ядроның дәл ортасында."],["Тіршілік циклы","Ішекке сыртқы ортадан циста түрінде түседі. Бірнеше сағаттан кейін бактериялармен қоректенетін қуыстық түрге айналады — иесіне қауіпті емес. Ағза әлсірегенде қуыстық түрі протеолиттік фермент бөліп, ішек қабырғасына еніп, ұлпалық түрге айналады. Жазыла бастағанда даму керісінше: ұлпалық → қуыстық → циста. Ішектің төменгі бөлігінде цистаға айналып, сыртқа шығады. Науқас тәулігіне 600 млн цистаға дейін бөледі."],["Патогенезі","Вегетативті түрі ішек қабырғасына еніп, жара түзеді. Іш қатты ауырып, қанды-шырышты нәжіс байқалады, ауру жүдеп, анемия дамиды. Асқынғанда қан арқылы басқа мүшелерге (бауыр т.б.) тарап, абсцесс (іріңді ісік) тудырады."],["Эпидемиологиясы","{{antroponoz|Антропоноз}}. Инвазия көзі — тек адам. {{aliment|Алиментарлық}} жолмен жұғады. Цисталарды {{mehan|механикалық}} тасымалдаушылар — шыбын мен тарақан."],["Диагностикасы","Нәжісті микроскопиялау (эритроциттері бар ұлпалық форма, 4 ядролы цисталар), серологиялық реакция. Ауру туғызбайтын {{e_coli|ішек}} және {{e_hart|Гартман}} амебаларынан ажырата білу керек."],["Алдын алуы","Жеке — тамақ алдында және әжетханадан кейін қол жуу, тағамды термиялық өңдеу, тағамды шыбындардан қорғау. Қоғамдық — су көздерін бақылау, қоғамдық тамақтану жұмысшыларын тексеру."]]],
+f_magna:["Ұлпалық форма","forma magna","Дизентериялық амебаның патогенді, ең ірі (60 мкм) вегетативті түрі; эритроциттермен қоректенеді.",[["Морфологиясы","Сопақша, ең үлкен, диаметрі 20–60 мкм. Экто- және эндоплазмасы анық көрінеді. {{psevdopod|Жалған аяқтары}} ұзын, кең. Ядросы ірі, {{kariosoma|кариосомасы}} ядроның дәл ортасында."],["Қоректенуі","Эритроциттерді жұтып, {{vakuol|ас қорыту вакуолін}} түзеді — бұл басты диагностикалық белгі."],["Маңызы","Ішек қабырғасын ерітіп, жара түзеді — амебиаздың клиникалық көріністерін тудырады."]]],
+f_minuta:["Ішек қуыстық форма","forma minuta","Дизентериялық амебаның ішек қуысында тіршілік ететін кіші (20 мкм) түрі.",[["Морфологиясы","Диаметрі 20 мкм шамасында, кіші, сопақша. Экто- және эндоплазмасы онша анық байқалмайды. Жалған аяқтары кең, қысқа."],["Қоректенуі","Ас қорыту вакуолінде тек бактериялар кездеседі."],["Маңызы","Иесіне қауіпті емес. Ағза әлсірегенде {{f_magna|ұлпалық түрге}} айналады, ал ішектің төменгі бөлігінде {{f_cista|цистаға}} айналады."]]],
+f_cista:["Дизентериялық амебаның цистасы","forma cista","Дөңгелек, 8–15 мкм, екі қабатты тығыз қабықты, 4 ядролы инвазиялық форма.",[["Морфологиясы","Диаметрі 8–15 мкм, дөңгелек. Тығыз екі қабатты қабығы бар, ішінде 4 ядросы болады, кариосомасы симметриялы (ортада)."],["Маңызы","Инвазиялық саты: сыртқы ортада сақталып, адамға алиментарлық жолмен жұғады."],["Ажырату","{{e_coli|Ішек амебасының}} цистасы ірі (15–30 мкм) және 8 ядролы; {{e_hart|Гартман амебасының}} цистасы 4 ядролы, бірақ кіші (5–10 мкм)."]]],
+e_coli:["Ішек амебасы","Entamoeba coli","Тоқ ішек қуысында тіршілік ететін, ауру туғызбайтын амеба.",[["Орналасуы","Тек ішек қуысында тіршілік етеді, бактериялармен қоректенеді."],["Морфологиясы","Вегетативті түрі 20–40 мкм, экто- және эндоплазмасы анық байқалмайды, цитоплазмасы біркелкі боялған. {{kariosoma|Кариосомасы}} ортадан шеткері (эксцентрлі) орналасқан. Ас қорыту вакуолінде бактериялар көрінеді."],["Цистасы","Ірі — 15–30 мкм, ішінде 8 ядро бар."],["Медициналық маңызы","Ауру туғызбайды, бірақ диагноз қойғанда {{e_hist|дизентериялық амебадан}} ажырата білу керек."]]],
+e_hart:["Гартман амебасы","Entamoeba hartmanni","Тоқ ішек қуысындағы ұсақ, ауру туғызбайтын амеба.",[["Орналасуы","Тоқ ішектің қуысы."],["Морфологиясы","Вегетативті түрі өте кіші — 5–12 мкм, цитоплазмасы экто- және эндоплазмаға бөлінбейді."],["Цистасы","4 ядролы, бірақ дизентериялық амебаның цистасынан кіші — 5–10 мкм."],["Медициналық маңызы","Ауру туғызбайды; {{e_hist|E. histolytica}} цистасымен шатастырмау керек."]]],
+e_ging:["Ауыз қуысының амебасы","Entamoeba gingivalis","Адамның ауыз қуысында жиі кездесетін, уақытша патогенді амеба.",[["Орналасуы","Адамның ауыз қуысы: тістің беті, тіс еттері; таңдай, бадамша бездерде де болады."],["Морфологиясы","Вегетативті түрі 6–30 мкм. Циста түзбейді."],["Патогенділігі","Уақытша патогенді деп есептеледі: тіске тастың байлануын күшейтеді, тіс еттерінің ісіп, қабынуына әкеп соғады."]]],
+b_coli:["Ішек балантидийі","Balantidium coli","Балантидиаздың қоздырғышы — адамдағы жалғыз паразит инфузория.",[["Ауруы","Балантидиаз (балантидиялық дизентерия)."],["Орналасуы","Адамның тоқ ішегі."],["Географиялық таралуы","Барлық жерде таралған. Қазақстанның кейбір аудандарында 4%-ға дейін адамдар ауырады."],["Морфологиясы","Вегетативті түрі сопақша, ұзындығы 50–150 мкм, денесі {{kirpikshe|кірпікшелермен}} жабылған. Бұршақ тәрізді ірі {{makronucl|вегетативті ядросы}} жақсы көрінеді, өте кіші {{mikronucl|генеративті ядросы}} сирек көрінеді. Алдыңғы ұшында {{cytostom|цитостом}} мен цитофаринкс бар. Цистасы дөңгелек, екі қабатты, диаметрі 50–70 мкм."],["Тіршілік циклы","Циста сыртқы ортадан алиментарлық жолмен ішекке түсіп, вегетативті түрге айналады. Адам ағзасында кері даму (циста түзу) сирек жүреді."],["Патогенезі","Ішек қабырғасын жарақаттап, қабындырады, жара түзеді. Науқастың ішінен қанды-ірің өтеді (балантидиялық дизентерия), құсады. Кейде өлімге әкеледі немесе созылмалы түрге ауысады."],["Эпидемиологиясы","{{antropozoonoz|Антропозооноз}}. Инвазия көзі көбінесе шошқалар ({{rezervuar|резервуар}}). {{aliment|Алиментарлық}} жолмен жұғады. Көбінесе шошқа фермасының жұмысшылары ауырады."],["Диагностикасы","Нәжісті микроскопиялау — вегетативті формасын және цистасын табу."],["Алдын алуы","Жеке тазалық гигиенасын сақтау; шошқа фермаларындағы санитарлық бақылау."]]],
+psevdopod:["Жалған аяқтар","Псевдоподиялар","Цитоплазманың уақытша өсінділері — қозғалу және қорек ұстау органоиды.",[["Анықтамасы","Цитоплазманың уақытша түзілетін өсінділері. Олардың көмегімен саркодалар қозғалады және қоректі қамтып жұтады (фагоцитоз)."],["Кімде бар","{{sarcodina|Саркодалар}} класы — амебалар."],["Диагностикалық белгі","{{f_magna|Ұлпалық формада}} — ұзын, кең; {{f_minuta|қуыстық формада}} — кең, қысқа."]]],
+yadro:["Ядро","Nucleus","Жасушаның тұқым қуалау ақпаратын сақтайтын органоиды.",[["Анықтамасы","Жасушаның генетикалық ақпаратын сақтайтын және тіршілік процестерін басқаратын органоид."],["Қарапайымдылардағы саны","Амебаларда — 1 (цистада 4 немесе 8); лямблияда — 2; инфузорияларда — үлкен {{makronucl|вегетативті}} және кіші {{mikronucl|генеративті}}."],["Боялуы","Романовский–Гимза бойынша боялған препараттарда ядро қызыл, цитоплазма көк түсті."]]],
+kariosoma:["Кариосома","","Ядро ішіндегі хроматиннің тығыз шоғыры; оның орны амебаларды ажыратуға көмектеседі.",[["Анықтамасы","Ядроның ішіндегі тығыз хроматин денешігі."],["Диагностикалық маңызы","{{e_hist|Дизентериялық амебада}} — ядроның дәл ортасында (симметриялы); {{e_coli|ішек амебасында}} — ортадан шеткері (эксцентрлі)."]]],
+vakuol:["Ас қорыту вакуолі","","Жұтылған қорегі қорытылатын цитоплазмалық көпіршік.",[["Анықтамасы","Жұтылған қоректік бөлшектер (бактериялар, эритроциттер) қорытылатын көпіршік."],["Диагностикалық маңызы","Вакуольдерінде фагоцитозданған эритроциттердің болуы — {{f_magna|дизентериялық амебаның ұлпалық түрінің}} және {{b_coli|балантидийдің}} белгісі. {{e_coli|Ішек амебасында}} тек бактериялар болады."]]],
+kirpikshe:["Кірпікшелер","Cilia","Инфузориялардың денесін жабатын көптеген қысқа қозғалу органоидтары.",[["Анықтамасы","Дене бетін қаптаған көптеген қысқа цитоплазмалық өсінділер; тербеліп, жасушаны қозғалтады."],["Кімде бар","{{infusoria|Инфузориялар}} — {{b_coli|балантидий}}. Препаратта кірпікшелер әлсіз көрінеді."]]],
+cytostom:["Цитостом","Жасушалық ауыз","Инфузорияның қорек ұстайтын жасушалық аузы; цитофаринкске жалғасады.",[["Анықтамасы","Дененің алдыңғы ұшындағы ойық — жасушалық ауыз. Одан кейін цитофаринкс (жасушалық жұтқыншақ) орналасады."],["Кімде бар","{{b_coli|Балантидий}}."]]],
+makronucl:["Вегетативті ядро","Макронуклеус","Инфузорияның ірі, бұршақ тәрізді ядросы; зат алмасуды басқарады.",[["Анықтамасы","Ірі, бұршақ тәрізді ядро. Жасушаның зат алмасу процестерін басқарады."],["Кімде бар","{{b_coli|Балантидий}} — препаратта жақсы көрінеді, цистада да көрінеді."]]],
+mikronucl:["Генеративті ядро","Микронуклеус","Инфузорияның кішкене ядросы; жыныстық процеске қатысады.",[["Анықтамасы","Өте кішкене ядро; жыныстық процеске (конъюгацияға) қатысады."],["Кімде бар","{{b_coli|Балантидий}} — препараттан сирек көрінеді."]]],
+talshyk:["Талшық","Flagellum","Цитоплазманың жіңішке жіп тәрізді өсіндісі — қозғалу органоиды.",[["Анықтамасы","Цитоплазманың жіңішке жіп тәрізді өсіндісі, дененің алдыңғы ұшында орналасады. Қозғалу органоиды болып табылады."],["Бекінуі","Базалды денеге — {{kinetoplast|кинетопласқа}} (блефаропласқа) бекінеді."],["Саны","Лейшманияның лептомонадалық формасында — 1; трипаносомада — 1; трихомонадада — 4 бос + 1 мембранада; лямблияда — 4 жұп."]]],
+kinetoplast:["Кинетопласт","Базалды дене, блефаропласт","Талшық бекінетін, оны қозғалысқа келтіретін базалды дене.",[["Анықтамасы","Талшықтарды қозғалысқа келтіретін базалды дене; құрамында ДНҚ бар ерекше митохондрия бөлігі."],["Көрінуі","Лейшманияда — таяқша тәрізді, ядроның жанында; трипаносомада — дененің артқы бөлігінде нүкте түрінде."]]],
+pellikula:["Пелликула","","Талшықтылардың денесін қаптайтын жұқа серпімді қабық.",[["Анықтамасы","Денені қаптайтын жұқа қабық; жасушаға тұрақты пішін береді."],["Байланысы","Кейде пелликула мен талшықтың арасында {{undul|ундуляциялық мембрана}} болады."]]],
+undul:["Ундуляциялық мембрана","Ундул жарғағы","Пелликула мен талшық арасындағы толқын тәрізді цитоплазмалық жарғақ.",[["Анықтамасы","Пелликула мен талшықтың арасындағы толқын тәріздес цитоплазмалық жарғақ. Толқындап, сұйық ортада қозғалуға көмектеседі."],["Кімде бар","{{t_gamb|Трипаносома}} — денесінің бойымен; {{t_vag|қынап трихомонадасы}} — дененің ортасына дейін; {{t_hom|ішек трихомонадасы}} — дененің бүкіл бойымен."]]],
+aksostil:["Аксостиль","","Дененің бойымен өтетін тірек таяқша; денені екі жартыға бөледі.",[["Анықтамасы","Дененің ортасынан өтетін тірек құрылым (тірек органоиды)."],["Кімде бар","{{lamblia|Лямблия}} — денесін екі симметриялы жартыға бөледі; {{t_vag|трихомонада}} — денесін бойлай өтіп, артқы ұшынан шығады."]]],
+l_trop:["Тері лейшманиозының қоздырғышы","Leishmania tropica minor / major","Тері лейшманиозын тудырады; теріде ұзақ жазылмайтын жара пайда болады.",[["Ауруы","Тері лейшманиозы."],["Орналасуы","Тері жасушалары."],["Географиялық таралуы","Еуропа, Азия, Америка елдері; Кавказ, Түрікменстан."],["Морфологиясы","Жасушаішілік паразиттер, өте кішкентай — 2–8 мкм. Екі формасы: {{leish_form|лейшманиялық (талшықсыз)}} және {{lepto_form|лептомонадалық (талшықты)}}."],["Тіршілік циклы","Иелердің алмасуымен жүреді. Жұқтырушысы — {{phlebotomus|бәкене шыбындар (Phlebotomus)}}. Резервуары: L. tropica minor үшін — адам; L. tropica major үшін — кеміргіштер (сарышұнақ, құмтышқан, атжалман), табиғатта жұқтырылуы 70%-ға дейін."],["Клиникалық түрлері","Қалалық антропоноздық түрі — {{antropik|антропиялық ошақта}}: инкубациясы баяу, 3 айға дейін; жарасы ірі, 1–1,5 жылда тыртықтанып бітеді; көбіне бет пен қол терісі.<br>Ауылдық зооноздық түрі («пенде жарасы») — {{tabigi|табиғи ошақта}}, резервуары кеміргіштер: инкубациясы қысқа — шаққаннан 1–2 аптадан кейін, көп ұсақ жаралар; 3–6 айда бітеді; көбіне қол-аяқ терісі."],["Диагностикасы","Жараның бетін қырып алып, микроскоппен қарау."],["Алдын алуы","Бәкене шыбындардың шағуынан жеке қорғану. Жануарлардан алынған лейшмания штаммымен вакцинация. Москиттермен және кеміргіштермен қоғамдық күрес; кеміргіш індерін хлорпикринмен залалсыздандыру."]]],
+l_don:["Висцералды лейшманиоздың қоздырғышы","Leishmania donovani, L. infantum","Ішкі мүшелерді (бауыр, көкбауыр, сүйек кемігі) зақымдайтын висцералды лейшманиозды тудырады.",[["Ауруы","Висцералды (ішкі) лейшманиоз; үнділік түрі — кала-азар («қара ауру»)."],["Орналасуы","Ішкі мүшелердің жасушалары: бауыр, көкбауыр, сүйек кемігі, лимфа түйіндері."],["Географиялық таралуы","Үндістан, Жерорта теңізі елдері, Орта Азия. Қазақстанда балалар лейшманиозы Қызылорда, Шымкент, Алматы облыстарында тіркелген."],["Морфологиясы","{{leish_form|Талшықсыз ұлпалық сатысы}} — омыртқалылардың жасушаларында, сопақша, ядросы дөңгелек, кинетопласы таяқша тәрізді, 2–6 мкм. {{lepto_form|Талшықты сатысы}} — омыртқасыздардың ішегінде, созылыңқы, артқы ұшы үшкір, алдыңғы ұшында талшық, 10–20 мкм."],["Тіршілік циклы","Москит науқастың қанын (тін сұйықтығын) сорғанда, асқазанына талшықсыз түрі түсіп, талшықты түрге айналады және 6–8 сағаттан кейін инвазиялық түрге айналады. Адамға бәкене шыбын шаққанда жұғады."],["Патогенезі","Бауыр, көкбауыр жасушаларын, жілік майын, орталық жүйке жүйесін зақымдайды; анемия, кейде өлім. Температураның күрт өзгеруі, қалтырау; зақымданған мүшелердің ұлғаюы. Көбінесе 12 жасқа дейінгі балалар ауырады."],["Эпидемиологиясы","{{antropozoonoz|Антропозоонозды}}, табиғи-ошақтық, {{transmiss|трансмиссивті}} ауру. {{phlebotomus|Москит}} — әрі ие, әрі жұқтырушы. Резервуары: антропиялық ошақта — адам мен ит, табиғатта — кеміргіштер мен түлкілер."],["Географиялық түрлері","Үнділік (кала-азар) — Үндістан, Жапония, Африка; жерортатеңіздік және ортаазиялық (балаларды зақымдайтын) — Батыс Еуропа, Орта Азия."],["Диагностикасы","Төс сүйегін пункциялау (сүйек кемігі), лимфа түйіндерін микроскопиялау, қоректік ортаға себу."],["Алдын алуы","Бәкене шыбындардың шағуынан жеке қорғану, бәкене шыбындар мен кеміргіштермен күрес, лейшманиозбен ауырған иттерді жою."]]],
+leish_form:["Лейшманиялық (талшықсыз) форма","Амастигота","Омыртқалылардың жасушаларында тіршілік ететін, талшығы жоқ дөңгелек форма.",[["Морфологиясы","Дөңгелек немесе сопақша, 2–6 мкм. Ортасында ядросы, алдыңғы жағында {{kinetoplast|кинетопласы}}. Талшығы жоқ, денесінен сыртқа шықпайды."],["Қайда тіршілік етеді","Адам және басқа омыртқалылардың (сүтқоректілердің) ағзасында, жасуша ішінде."],["Диагностикалық маңызы","Сүйек кемігі жағындысында, тері жарасы жағындысында осы форманы табады."]]],
+lepto_form:["Лептомонадалық (талшықты) форма","Промастигота","Жұқтырушы насекомның ішегінде тіршілік ететін ұзынша, талшықты форма.",[["Морфологиясы","Денесі ұзын (10–25 мкм), созылыңқы, артқы жағы сүйірлеу. Ортасында ядросы, алдыңғы жағында {{kinetoplast|кинетопласты}} және бос {{talshyk|талшығы}}."],["Қайда тіршілік етеді","Тасымалдаушы — {{phlebotomus|бәкене шыбынның}} ағзасында және қоректік ортада."]]],
+phlebotomus:["Бәкене шыбындар (москиттер)","Phlebotomus","Лейшманиялардың спецификалық жұқтырушысы.",[["Рөлі","Лейшманиялардың {{specif|спецификалық}} жұқтырушысы; денесінде паразит талшықты түрге айналып, көбейеді. Әрі ие, әрі жұқтырушы."],["Жұқтыру тәсілі","{{inokul|Инокуляция}} — шағу арқылы."],["Күрес","Жеке қорғану (репелленттер, тор), инсектицидтер."]]],
+t_gamb:["Африкалық трипаносома","Trypanosoma gambiense","Африкалық трипаносомоздың (ұйқы ауруының) қоздырғышы.",[["Ауруы","Африкалық трипаносомоз — ұйқы ауруы."],["Орналасуы","Адам және омыртқалылардың қан плазмасы, лимфа, лимфа түйіндері, жұлын сұйықтығы, жұлын мен бас миының ұлпалары."],["Географиялық таралуы","Батыс Африканың экваторлық аймағы."],["Морфологиясы","Ұзындығы 13–39 мкм (препаратта 17–28). Денесі иілген, созылыңқы, артқы жағы сүйірлеу. Ядросы ортада, {{kinetoplast|кинетопласты}} бар. Пелликула мен талшық арасында {{undul|ундуляциялық мембрана}}. Қоректенуі осмостық, көбеюі жыныссыз."],["Тіршілік циклы","Иелердің алмасуымен жүреді. {{tsetse|Це-це шыбыны}} ауру адам немесе жануар қанын сорғанда трипаносомаларды жұтады. Шыбынның ағзасында бірнеше кезеңде дамып, 5–6 күннен кейін инвазиялық түрге айналады."],["Патогенезі","Қанда, бауырда, жұлын мен бас миында паразиттік тіршілік етеді. Лимфа түйіндері ұлғаяды, тері бөртпелері. Кейін ақыл-ес нашарлау, арықтау, ұйқышылдық. 7–10 жылға созылады, емделмесе өлімге әкеледі."],["Эпидемиологиясы","{{antropozoonoz|Антропозоонозды}} {{transmiss|трансмиссивті}} ауру. Спецификалық жұқтырушысы — це-це шыбыны. Резервуарлары: табиғи ошақта — жабайы тұяқтылар; антропиялық ошақта — адамдар мен ірі қара мал. Бізде тек әкелінген жағдайлар тіркелген."],["Диагностикасы","Қан, лимфа, жұлын сұйықтығын микроскопиялау; серологиялық реакция; қоректік ортаға себу."],["Алдын алуы","Жеке — це-це шыбынының шағуынан қорғану, дәрілік препараттар қабылдау. Жалпы — тасымалдаушылармен күрес."]]],
+t_cruzi:["Америкалық трипаносома","Trypanosoma cruzi","Америкалық трипаносомоздың — Чагас ауруының қоздырғышы.",[["Ауруы","Америкалық трипаносомоз (Чагас ауруы)."],["Морфологиясы мен биологиясы","{{t_gamb|T. gambiense}}-ге ұқсас."],["Жұқтырушысы","Триатомдық — «сүю» қандаласы. Қоздырғыш қандала нәжісімен шағылған жерге енеді — {{kontamin|контаминация}}."],["Резервуары","Адамдар, маймылдар, жыртқыш сүтқоректілер, кеміргіштер."],["Таралуы","Америка."],["Ерекшелігі","Жиі өліммен аяқталады."],["Диагностикасы","Қан жағындысын микроскопиялау, серологиялық реакция."]]],
+tsetse:["Це-це шыбыны","Glossina","Африкалық трипаносомалардың спецификалық жұқтырушысы.",[["Рөлі","{{t_gamb|Trypanosoma gambiense}} қоздырғышының ерекше ({{specif|спецификалық}}) жұқтырушысы. Шыбын ағзасында трипаносомалар 5–6 күнде инвазиялық түрге жетіледі."],["Таралуы","Экваторлық Африка."]]],
+lamblia:["Лямблия","Lamblia intestinalis (Giardia)","Лямблиоздың қоздырғышы; аш ішекте және өт жолдарында тіршілік етеді.",[["Ауруы","Лямблиоз."],["Ашылуы","1859 жылы Харьков университетінің профессоры Д.Ф. Лямбль ашқан."],["Орналасуы","Аш ішек, ең бастысы он екі елі ішек; бауырдың өт жолдары."],["Географиялық таралуы","Барлық жерде."],["Морфологиясы","Вегетативті түрі алмұрт пішіндес, 10–18 мкм. Дененің ортасынан {{aksostil|аксостиль}} өтеді, денесі симметриялы. 4 жұп {{talshyk|талшық}}. Алдыңғы кең бөлігінде симметриялы 2 {{yadro|ядро}}. Құрсақ жағы ойыс — {{sorgysh|сорғыш диск}}, ол арқылы ішекке бекінеді. Цистасы сопақша, 10–14 мкм, екі қабатты қабықты, талшықтары көрінбейді; пісіп-жетілгенде 4 ядролы."],["Тіршілік циклы","Иелері ауыспайды, бір ағзада дамиды. Адамда вегетативті және циста сатысында кездеседі. Циста нәжіспен сыртқа шығады. Лас су, тамақ, көкөніс, жеміс-жидек арқылы ішекке түседі."],["Патогенезі","Ішектік түрі — ішек пен қарын жұмысы бұзылады, іш өтеді. Бауырлық түрі — гепатит, холецистит симптомдары."],["Эпидемиологиясы","{{antroponoz|Антропоноз}}; инвазия көзі тек адам. {{aliment|Алиментарлық}} жолмен жұғады. Таралуы сумен жабдықтау жүйесі мен санитарлық жағдайға байланысты."],["Диагностикасы","Ұлтабар (дуоденалды) сөлін және нәжісті микроскопиялау; серологиялық реакция. Тек циста табылуы — аурудың белгісі болмауы мүмкін, клиникамен бірге бағалау керек."],["Алдын алуы","Жеке бас гигиенасын сақтау, қайнатылған су ішу, көкөністер мен жемістерді жуу."]]],
+sorgysh:["Сорғыш диск","","Лямблияның құрсақ жағындағы ойыс — ішек қабырғасына бекіну органы.",[["Анықтамасы","Лямблия денесінің ішкі (құрсақ) жағындағы ойыс; сорғыш (жабысқақ) диск қызметін атқарады."],["Маңызы","Осы диск арқылы паразит ішек эпителийіне бекінеді, бұл ас қорытудың бұзылуына әкеледі."]]],
+t_vag:["Қынап трихомонадасы","Trichomonas vaginalis","Урогенитальды трихомоноздың қоздырғышы; жыныстық жолмен жұғады.",[["Ауруы","Урогенитальды трихомоноз."],["Орналасуы","Әйелдерде — қынап және жатыр мойны; еркектерде — зәр шығару өзегі, қуық, қуықасты безі."],["Географиялық таралуы","Барлық жерде."],["Морфологиясы","Алмұрт тәрізді, 14–30 мкм. Алдыңғы жағынан 4 бос {{talshyk|талшық}} шығады. Бесінші талшық пен пелликула арасында дененің ортасына дейін {{undul|ундуляциялық мембрана}}. {{aksostil|Аксостиль}} денені екі жартыға бөледі. Ядросы алдыңғы жағында. Ас қорыту вакуольдерінде лейкоциттер, эритроциттер, бактериялар."],["Тіршілік циклы","Тек вегетативті сатыда болады, циста түзбейді. Жұқтырылу көрсеткіші әйелдерде 20–30%, еркектерде 15%."],["Жұғу жолы","Жыныстық қатынас арқылы ({{kontakt|контактілі}}); сирек — ортақ гигиеналық заттар, төсеніштер, лас гинекологиялық құралдар мен қолғаптар арқылы."],["Патогенезі","Жыныс және зәр шығару жолдарында қабыну тудырады. Жедел түріне бөлінділер мен қышу тән. Жүкті әйелдерде ұрыққа патологиялық әсер етуі мүмкін. Симптомсыз да жүреді; ерлердің басым көпшілігінде симптомсыз."],["Эпидемиологиясы","{{antroponoz|Антропонозды}} контактілі ауру. Жұғу көзі — адам. Сыртқы ортада бірнеше сағаттан кейін өледі."],["Диагностикасы","Несеп және жыныс бөлінділерін микроскопиялау («аспалы тамшы» әдісі), серологиялық реакция."],["Алдын алуы","Жыныстық гигиенаны сақтау, науқастарды (серіктестерді бірге) емдеу."]]],
+t_hom:["Ішек трихомонадасы","Trichomonas hominis","Ішек трихомонозының қоздырғышы; тоқ ішекте, шартты патогенді.",[["Орналасуы","Тоқ ішек."],["Таралуы","Барлық жерде."],["Морфологиясы","Сопақша, 5–15 мкм, 1 ядро, 3–4 бос талшық. Қынап трихомонадасынан айырмашылығы — мөлшері кішірек, {{undul|ундуляциялық мембрана}} дененің бүкіл бойымен созылады. Циста жоқ. Бактериялармен қоректенеді."],["Патогенезі","Көбіне сау адамдарда кездеседі. Кейбір ішек ауруларын асқындыруы мүмкін — бұл жағдайда ұлпалармен қоректенуге ауысады."],["Жұғуы","{{aliment|Алиментарлық}} жолмен."],["Диагностикасы","Нәжісті микроскопиялау."]]],
+t_tenax:["Ауыз трихомонадасы","Trichomonas tenax","Ауыз қуысында тіршілік ететін, шартты патогенді трихомонада.",[["Орналасуы","Ауыз қуысы; көбіне тіс ауырғанда (кариесте), ауыз гигиенасы нашар болғанда."],["Таралуы","Сау адамдардың 30%-ында табылады."],["Морфологиясы","Құрылысы {{t_vag|қынап трихомонадасына}} ұқсас, тек тұрқының кішілігімен (6–13 мкм) ажыратылады."]]],
+plasmodium:["Безгек плазмодийі","Plasmodium","Безгектің қоздырғышы; адамда жыныссыз, Anopheles масасында жынысты көбейеді.",[["Адамға патогенді 4 түр","{{p_vivax|P. vivax}} — үш күндік безгек; {{p_malariae|P. malariae}} — төрт күндік безгек; {{p_falc|P. falciparum}} — тропикалық безгек; {{p_ovale|P. ovale}} — овале-безгек."],["Тіршілік циклы","{{aralyk|Аралық иесі}} — адам ({{shizogonia|шизогония}}: {{tkan|ұлпалық}} және {{eritro|эритроцитарлық}} циклдер). {{akyrgy|Ақырғы иесі}} — {{anopheles|Anopheles масасы}} ({{sporogonia|спорогония}})."],["Патогенезі","Қараңыз: {{malaria_pat|безгектің патогенезі мен ұстамасы}}."],["Эпидемиологиясы","{{antroponoz|Антропоноздық}} {{transmiss|трансмиссивті}} ауру: адамның плазмодийлерінің резервуар иесі — тек адам. Спецификалық жұқтырушысы — Anopheles тұқымдасының масасы, инвазиялық масаның шағуы арқылы жұғады. Паразиттің масада дамуы үшін ауа температурасы шамамен +14…16 °C-тан төмен болмауы керек, сондықтан безгек жылы климатты аймақтарда тараған. Қазақстанда аурудың ошағы жойылған, тек әкелінген жағдайлар тіркеледі."],["Диагностикасы","Қан тамшысын (жұқа жағынды және қалың тамшы) микроскоппен қарау — шизонттарды, мерозоиттерді, гаметоциттерді табу; серологиялық реакциялар."],["Алдын алуы","Жеке — масаның шағуынан қорғану. Қоғамдық — науқастарды анықтау, емдеу, масаларды жою."]]],
+p_vivax:["Plasmodium vivax","Үш күндік безгек","Үш күндік безгектің қоздырғышы; ұстама 48 сағат сайын қайталанады.",[["Ауруы","Үш күндік безгек."],["Эритроцитарлық циклы","48 сағат — ұстама әр 48 сағат сайын (әр үшінші күні)."],["Қандағы белгілері","Жас шизонт — сақина тәрізді. Пісіп-жетілген шизонт — амебоид, жалған аяқтары бар, эритроцитті толтырады. Бөлінгенде 14–22 мерозоит түзеді. Зақымданған эритроцит ұлғаяды, онда спецификалық Шюффнер дәндері болады. Ядросы қызыл, цитоплазмасы көк түске боялады."]]],
+p_malariae:["Plasmodium malariae","Төрт күндік безгек","Төрт күндік безгектің қоздырғышы; ұстама 72 сағат сайын.",[["Ауруы","Төрт күндік безгек."],["Эритроцитарлық циклы","72 сағат — ұстама әр 72 сағат сайын."],["Қандағы белгілері","Жас шизонттары сақина тәрізді; пісіп-жетілген шизонт эритроцитті таспа (лента, белдік) тәрізді көлденең қоршап жатады. Бөлінгенде 6–12 мерозоит түзеді."]]],
+p_falc:["Plasmodium falciparum","Тропикалық безгек","Тропикалық безгектің қоздырғышы — ең ауыр түрі.",[["Ауруы","Тропикалық безгек — ең ауыр, жиі өліммен аяқталатын түрі."],["Ұлпалық сатысы","6 тәулікке дейін созылады."],["Ұстамасы","Шизонттар әртүрлі жылдамдықпен жетілетіндіктен, ұстама күнде әртүрлі уақытта, тұрақсыз болады."],["Қандағы белгілері","Жас шизонттары өте ұсақ сақиналар; бір эритроцитте 2–3-тен орналасады. Пісіп-жетілгені дөңгелек. Гаметоциттері жарты ай (айшық, банан) тәрізді, 9–12 мкм. Бөлінгенде 12–24 мерозоит түзеді."]]],
+p_ovale:["Plasmodium ovale","Овале-безгек","Овале-безгектің қоздырғышы; дамуы P. vivax-ке ұқсас, ұстама 48 сағат сайын.",[["Ауруы","Овале-безгек (овомалярия)."],["Эритроцитарлық циклы","48 сағат."],["Қандағы белгілері","Даму сатылары {{p_vivax|P. vivax}}-ке ұқсас. Бірақ паразит бөлген ферменттер әсерінен зақымданған эритроцит сопақша болып, шеттері шашақталған, жұлдызша, бұрышты пішінге өзгереді; цитоплазмасында ірі дәндер көрінеді."]]],
+anopheles:["Безгек масасы","Anopheles","Безгек плазмодийлерінің ақырғы иесі және спецификалық жұқтырушысы.",[["Рөлі","Плазмодийдің {{akyrgy|ақырғы иесі}}: денесінде жынысты көбею — {{sporogonia|спорогония}} жүреді. {{specif|Спецификалық}} жұқтырушы."],["Жұқтыру","Тек ұрғашы масалар қан сорады; сілекейімен {{sporozoit|спорозоиттерді}} енгізеді — {{inokul|инокуляция}}."],["Таралуы","Көптеген елдерде, әсіресе тропикалық және субтропикалық климатты жерлерде."]]],
+sporozoit:["Спорозоит","","Масаның сілекей безінде жиналатын, адамға шағу арқылы енетін инвазиялық саты.",[["Түзілуі","{{oocista|Ооциста}} ішінде көп рет бөліну арқылы түзіліп, масаның сілекей бездеріне жиналады."],["Адамдағы жолы","Маса шаққанда қанға түсіп, қан тамырлары арқылы бауыр жасушаларына енеді — {{tkan|ұлпалық цикл}} басталады."]]],
+shizogonia:["Шизогония","","Жыныссыз көп рет бөліну жолымен көбею; адам ағзасында жүреді.",[["Анықтамасы","Ядро бірнеше рет бөлініп, кейін цитоплазма бөлінуі арқылы бір {{shizont|шизонттан}} көптеген {{merozoit|мерозоиттер}} түзілетін жыныссыз көбею."],["Плазмодийде","Адамда екі рет жүреді: {{tkan|бауыр жасушаларында (ұлпалық шизогония)}} және {{eritro|эритроциттерде (эритроцитарлық шизогония)}}."]]],
+tkan:["Ұлпалық (бауырлық) цикл","Экзоэритроцитарлық шизогония","Спорозоиттердің бауыр жасушаларында шизогониямен көбеюі.",[["Барысы","Плазмодийдің спорозоиттарымен зақымданған маса шаққанда, олар адамның қанына түседі, қан тамырлары арқылы бауыр жасушаларына тоқтап, ұлпалық шизонт түзеді. Шизогония жолымен бірнеше рет бөлініп, мерозоиттер түзіледі."],["Сандық көрсеткіштер","Әр шизонттан 1000-нан 5000-ға дейін мерозоит пайда болады. Тропикалық безгекте ұлпалық сатысы 6 тәулікке дейін созылады."],["Клиникалық маңызы","Инкубациялық кезеңге сәйкес келеді (8–10 күн). Кейбір түрлерде бауырда ұзақ сақталатын формалар кеш рецидивтер береді."],["Келесі саты","Мерозоиттер қанға шығып, эритроциттерге енеді → {{eritro|эритроцитарлық цикл}}."]]],
+eritro:["Эритроцитарлық цикл","","Мерозоиттердің эритроциттерде шизогониямен көбеюі; ұстамаларды тудырады.",[["Сатылары","Эритроциттерде плазмодийдің үш сатысы ажыратылады: {{shizont|шизонт}}, {{merozoit|мерозоит}}, {{gametocit|гаметоцит}}."],["Барысы","Жас шизонт — сақина тәрізді (ортада вакуоль). Гемоглобинмен қоректеніп үлкейеді, вакуолі кішірейіп, амебоид шизонтқа айналады, бүкіл эритроцитті алады. Шизогониямен бөлініп 8–24 мерозоит түзеді (морула). Эритроцит жарылып, мерозоиттер жаңа эритроциттерге енеді — цикл қайталанады."],["Ұзақтығы","P. malariae — 72 сағат; P. vivax, P. ovale — 48 сағат; P. falciparum — тұрақсыз."],["Маңызы","Эритроциттердің жарылуы мен улы заттардың шығуы {{malaria_pat|безгек ұстамасын}} тудырады."]]],
+shizont:["Шизонт","","Шизогониямен бөлінуге дайындалатын, өсіп-жетілетін паразит сатысы.",[["Сатылары","Жас шизонт — сақина тәрізді: ортасында үлкен вакуоль, цитоплазма мен ядро шетке ығысады. Боялған препаратта цитоплазмасы көгілдір, ядросы қызыл. Кейін амебоид шизонт, соңында бөлінуге дайын шизонт (морула)."],["Түрлік айырмашылықтары","{{p_vivax|P. vivax}} — амебоид; {{p_malariae|P. malariae}} — таспа тәрізді; {{p_falc|P. falciparum}} — ұсақ сақиналар, 2–3-тен; {{p_ovale|P. ovale}} — эритроцит сопақша, шашақты."]]],
+merozoit:["Мерозоит","","Шизогония нәтижесінде түзілетін ұсақ еншілес жасушалар; жаңа эритроциттерге енеді.",[["Морфологиясы","Майда, домалақ, ядросы ортада."],["Саны","Бір шизонттан: бауырда 1000–5000; эритроцитте 6–24 (түріне қарай)."],["Тағдыры","Көпшілігі жаңа эритроциттерге еніп, шизонтқа айналады; бір бөлігі {{gametocit|гаметоциттерге}} айналады."]]],
+gametocit:["Гаметоцит","","Эритроцитте түзілетін аталық және аналық жыныс формалары; масаны жұқтырады.",[["Түзілуі","Эритроциттердегі мерозоиттердің бір бөлігі шизонтқа айналмай, жыныс формаларына — аталық (микрогаметоцит) және аналық (макрогаметоцит) гаметоциттерге айналады."],["Морфологиясы","Ірі, дөңгелек немесе сопақша; {{p_falc|P. falciparum}}-да жарты ай тәрізді."],["Тағдыры","Ары қарай тек маса денесінде дамиды: маса ауру адамды шаққанда қанмен бірге асқазанына түседі → {{sporogonia|спорогония}}."]]],
+sporogonia:["Спорогония","","Плазмодийдің масадағы жынысты көбеюі; соңында спорозоиттер түзіледі.",[["Барысы","Масаның асқазанына түскен {{gametocit|гаметоциттер}} пісіп-жетілген аналық және аталық гаметаларға айналады. Олар қосылып (ұрықтану), зигота түзеді → {{ookineta|оокинета}} → {{oocista|ооциста}} → {{sporozoit|спорозоиттер}}."],["Ұзақтығы","Масада дамуы сыртқы орта температурасына байланысты — 7 күннен 40 күнге дейін."]]],
+ookineta:["Зигота және оокинета","","Гаметалардың қосылуынан түзілетін қозғалғыш зигота.",[["Анықтамасы","Аналық және аталық гаметалар қосылып, зигота түзеді; ол қозғалғыш оокинетаға айналады."],["Тағдыры","Оокинета масаның қарнының ішкі қабатын тесіп өтіп, сыртқы қабатына орналасады да, {{oocista|ооцистаға}} айналады."]]],
+oocista:["Ооциста","","Тығыз қабықпен қапталған зигота; ішінде көптеген спорозоиттер түзіледі.",[["Плазмодийде","Маса асқазанының сыртқы қабатында тығыз қабықпен қапталған ооциста түзіледі. Ішінде бірнеше рет бөлініп спорозоиттарға айналады; ооциста жарылып, спорозоиттер сілекей безіне барады."],["Токсоплазмада","Мысық ішегінде түзіліп, нәжіспен сыртқа шығады; кір қол арқылы жұғады."],["Кокцидияда","{{isospora|Isospora belli}} — сопақша, 20–30 мкм, екі қабатты қабықты, пісіп-жетілгенде 2 спороциста; 2–3 күннен кейін инвазиялық."]]],
+malaria_pat:["Безгектің патогенезі","Ұстама","Ұстама мерозоиттер мен улы заттардың қанға шығуына байланысты: қалтырау, қызба, тершеңдік.",[["Инкубациялық кезеңі","Қоздырғыштардың {{tkan|ұлпалық цикліне}} сәйкес келеді, 8–10 күнге дейін."],["Ұстаманың себебі","Мерозоиттердің эритроциттерден қанға шығуы және олармен бірге шыққан улы заттардың ағзаға әсері."],["Ұстама көрінісі","Температура көтеріледі, денесі дірілдеп, тоңады, басы қатты ауырады; кейін жалпы әлсіздік. Анемия, көкбауыр мен бауыр ұлғаяды. Кейде өліммен аяқталады."],["Ұстамалар жиілігі","Төрт күндік — 72 сағат сайын; үш күндік және овале-безгек — 48 сағат сайын; тропикалық — әртүрлі уақытта. Бұл шизонттардың жетілу жылдамдығына байланысты."],["Ағымы","2–3 айдан кейін белгілері жойылып, адам паразит тасымалдаушы болып қалады. Емделмесе рецидив болуы мүмкін, кейде 10–12 жылдан кейін де қайталанады."]]],
+toxo:["Токсоплазма","Toxoplasma gondii","Токсоплазмоздың қоздырғышы; жасуша ішінде көптеген мүшелерді зақымдайды.",[["Ауруы","Токсоплазмоз."],["Орналасуы","Адамдар мен жануарлардың бас миы, бауыр, көкбауыр, лимфа түйіндері, бұлшықет және басқа мүшелер."],["Географиялық таралуы","Барлық жерде; Қазақстанның барлық облыстарында кездеседі."],["Морфологиясы","Шизонт сатысындағы паразит жарты ай тәрізді, апельсин бөлігіне ұқсас: алдыңғы ұшы сүйір, артқы ұшы доғал. Ортасында ядро. Ұзындығы 4–7 мкм."],["Тіршілік циклы","Жасуша ішінде паразиттік тіршілік етеді. Адамда ұзынынан бөліну немесе шизогония жолымен көбейеді. Жасушада шоғырланған паразиттер — {{pseudocysta|псевдоциста}}; ол жарылғанда токсоплазмалар босап, жаңа жасушаларды зақымдайды. Мысық ішегінің қабырғасында жынысты жолмен (копуляция) көбейеді; зигота {{oocista|ооцистаға}} айналып, сыртқа шығады. Мысық — {{akyrgy|ақырғы ие}}, адам — {{aralyk|аралық ие}}."],["Патогенезі мен клиникасы","Туа біткен — ұрыққа жатыр (плацента) арқылы өтіп, ми мен көзді зақымдайды, кемтарлыққа ұшыратады, бала өлі туылуы мүмкін.<br>Жүре пайда болған — балаларда бөртпе, қызба, қалтырау; жүйке жүйесі, жүрек жұмысы бұзылады, көз зақымдалады. Ересектерде бірқалыпты: бауыр, лимфа түйіндері ұлғаюы мүмкін. Жиі симптомсыз."],["Эпидемиологиясы","{{antropozoonoz|Антропозооноз}}; қоздырғыштары көптеген сүтқоректілер мен құстарда. Антропиялық және табиғи ошақтары бар. Жұғу жолдары: алиментарлы — зақымданған жануар еті арқылы; ооцисталар — кір қол арқылы; контактілі — жарақаттанған тері арқылы; трансплацентарлы — жатыр арқылы ұрыққа."],["Диагностикасы","Жұлын сұйықтығы, қан, тін сұйықтықтары, лимфа түйінін микроскопиялау; серологиялық реакциялар; тері ішілік сынама; биосынама."],["Алдын алуы","Етті жақсы пісіру, мысықпен және топырақпен жанасқаннан кейін қол жуу, жүкті әйелдерді тексеру."]]],
+pseudocysta:["Псевдоциста","Жалған циста","Жасуша ішінде шоғырланған токсоплазмалар тобы.",[["Анықтамасы","Жасушада шизогонттардың (токсоплазмалардың) шоғырлануы псевдоциста (жалған циста) деп аталады. Оның нағыз қабығы болмайды — бұл зақымданған жасушаның мембранасы."],["Маңызы","Қабығы жарылғанда токсоплазмалар босап шығып, жаңа жасушаларға енеді. Тіндерде псевдоцисталарды табу — диагностикалық белгі."]]],
+isospora:["Ішек кокцидиясы","Isospora belli","Ішек кокцидиозының қоздырғышы; ішек қабырғасында паразиттік тіршілік етеді.",[["Ауруы","Ішек кокцидиозы (изоспороз)."],["Орналасуы","Адам ішегінің қабырғасы (эпителий жасушалары)."],["Тіршілік циклы","Жыныссыз және жынысты жолдармен көбейеді. Сыртқы ортаға 1–2 ядролы сопақша {{oocista|ооциста}} бөлінеді; 2–3 күннен кейін инвазиялық түрге жетіледі."],["Морфологиясы","Ооциста сопақша, 20–30 мкм, тығыз екі қабатты қабықты; пісіп-жетілгенде ішінде 2 дөңгелек спороциста."],["Патогенезі","Ішек қабырғасын зақымдап, жара түзеді. Іш жиі өтеді, қанды шырыш пайда болады (кокцидиялық дизентерия)."],["Эпидемиологиясы","{{aliment|Алиментарлық}} жолмен жұғады. Барлық жерде таралған. Қазақстанда 1940-жылдары кездескен, қазір сирек."],["Диагностикасы","Нәжісті микроскопиялау — ооцисталарды табу."]]]
+};
+const $=i=>document.getElementById(i);
+const esc=s=>s;
+const link=s=>s.replace(/\{\{(\w+)\|([^}]+)\}\}/g,(m,k,l)=>T[k]?`<a data-k="${k}">${l}</a>`:l);
+const deck=$('deck'),S=[...document.querySelectorAll('.s')],tip=$('tip'),pn=$('pn'),ov=$('ov'),pb=$('pb'),pt=$('pt'),bk=$('bk');
+for(const e of document.querySelectorAll('a[data-k]')){e.tabIndex=0;e.setAttribute('role','button')}
+let cur=0;
+const go=i=>{i=Math.max(0,Math.min(S.length-1,i));S[i].scrollIntoView({behavior:'smooth',inline:'start'})};
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){cur=S.indexOf(e.target);$('cnt').textContent=(cur+1)+' / '+S.length;try{history.replaceState(null,'','#'+e.target.id)}catch(_){}}},{root:deck,threshold:.6});
+S.forEach(s=>io.observe(s));
+$('pv').onclick=()=>go(cur-1);$('nx').onclick=()=>go(cur+1);
+$('fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(_){}};
+// tooltip
+let tk=null;
+const showTip=(el,x,y)=>{const t=T[el.dataset.k];if(!t)return;tip.innerHTML=`<b>${t[0]}</b>${t[2]}<i>Басыңыз — толық ақпарат</i>`;tip.style.opacity=1;placeTip(x,y)};
+const placeTip=(x,y)=>{const w=tip.offsetWidth,h=tip.offsetHeight;let L=x+14,Tp=y+16;if(L+w>innerWidth-8)L=x-w-14;if(L<8)L=8;if(Tp+h>innerHeight-8)Tp=y-h-14;tip.style.left=L+'px';tip.style.top=Tp+'px'};
+const hideTip=()=>{tip.style.opacity=0;tk=null};
+document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-k]');if(el&&!pn.contains(el)){if(tk!==el){tk=el;showTip(el,e.clientX,e.clientY)}}else if(tk)hideTip()});
+document.addEventListener('mousemove',e=>{if(tk)placeTip(e.clientX,e.clientY)});
+document.addEventListener('focusin',e=>{const el=e.target.closest('[data-k]');if(el&&!pn.contains(el)){const r=el.getBoundingClientRect();tk=el;showTip(el,r.left,r.bottom)}else hideTip()});
+// panel
+let hist=[];
+const render=k=>{const t=T[k];pt.innerHTML=t[0]+(t[1]?`<small>${t[1]}</small>`:'');pb.innerHTML=`<p class="lead">${link(t[2])}</p>`+t[3].map(([h,b])=>`<h4>${h}</h4><p>${link(b)}</p>`).join('');pb.scrollTop=0;bk.style.visibility=hist.length>1?'visible':'hidden';for(const a of pb.querySelectorAll('a[data-k]')){a.tabIndex=0;a.setAttribute('role','button')}};
+const open=k=>{if(!T[k])return;hideTip();if(!pn.classList.contains('o'))hist=[];hist.push(k);render(k);pn.classList.add('o');ov.style.display='block';$('cl').focus({preventScroll:true})};
+const close=()=>{pn.classList.remove('o');ov.style.display='none';hist=[]};
+document.addEventListener('click',e=>{const el=e.target.closest('[data-k]');if(el){e.preventDefault();open(el.dataset.k)}});
+document.addEventListener('keydown',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(el.dataset.k);return}
+if(e.key==='Escape'){if(pn.classList.contains('o'))close();return}
+if(pn.classList.contains('o'))return;
+if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}});
+$('cl').onclick=close;ov.onclick=close;bk.onclick=()=>{hist.pop();render(hist[hist.length-1])};
+const h=location.hash.slice(1),hi=S.findIndex(s=>s.id===h);if(hi>0)S[hi].scrollIntoView({inline:'start'});
+// check: report missing term keys in console
+for(const e of document.querySelectorAll('[data-k]'))if(!T[e.dataset.k])console.warn('missing',e.dataset.k);
+}
+</script>
+</body>
+</html>
